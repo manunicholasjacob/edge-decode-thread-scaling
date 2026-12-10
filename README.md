@@ -3,8 +3,11 @@
 [![reproduce](https://github.com/manunicholasjacob/edge-decode-thread-scaling/actions/workflows/reproduce.yml/badge.svg)](https://github.com/manunicholasjacob/edge-decode-thread-scaling/actions/workflows/reproduce.yml)
 
 Measurement artifact for **"Use More Threads, Not Fewer: Thread Scaling for LLM
-Decode on Hybrid and Homogeneous Edge CPUs"**, under review at IEEE
-Transactions on Parallel and Distributed Systems.
+Decode on Hybrid and Homogeneous Edge CPUs"**.
+
+**Status, 10 December 2026:** not under review. IEEE Transactions on Parallel and
+Distributed Systems rejected the manuscript on 2 December 2026, and it is being revised
+for a journal.
 
 Everything the paper claims about thread scaling is recomputed from the records
 in `data/` by the scripts in `code/`. Nothing in the tables or figures is typed
