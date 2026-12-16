@@ -1,0 +1,17 @@
+[17:58:28] === E3 phase split: sha=74a4da8c9fdb passes=3 nreq=8 ===
+[17:58:28] pass 1 order: t2_tb4 t3_tb4 t3_tb3 t4_tb4
+[18:00:14]   t2_tb4 pass=1 pos=1 temp=54.9 thr=0x0
+[18:02:15]   t3_tb4 pass=1 pos=2 temp=57.6 thr=0x0
+[18:04:33]   t3_tb3 pass=1 pos=3 temp=56.0 thr=0x0
+[18:06:35]   t4_tb4 pass=1 pos=4 temp=57.6 thr=0x0
+[18:06:55] pass 2 order: t2_tb4 t3_tb4 t4_tb4 t3_tb3
+[18:08:40]   t2_tb4 pass=2 pos=1 temp=56.0 thr=0x0
+[18:10:41]   t3_tb4 pass=2 pos=2 temp=57.6 thr=0x0
+[18:12:44]   t4_tb4 pass=2 pos=3 temp=58.2 thr=0x0
+[18:15:03]   t3_tb3 pass=2 pos=4 temp=56.5 thr=0x0
+[18:15:23] pass 3 order: t2_tb4 t3_tb4 t3_tb3 t4_tb4
+[18:17:08]   t2_tb4 pass=3 pos=1 temp=57.1 thr=0x0
+[18:19:09]   t3_tb4 pass=3 pos=2 temp=58.7 thr=0x0
+[18:21:28]   t3_tb3 pass=3 pos=3 temp=56.5 thr=0x0
+[18:23:30]   t4_tb4 pass=3 pos=4 temp=57.6 thr=0x0
+[18:23:50] === E3 DONE ===

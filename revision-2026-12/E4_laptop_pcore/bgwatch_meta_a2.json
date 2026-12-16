@@ -1,0 +1,72 @@
+{
+ "step": "E4",
+ "attempt": 2,
+ "start": "2026-12-04T07:06:22-06:00",
+ "end": "2026-12-04T07:26:27-06:00",
+ "rc": 0,
+ "done_marker": true,
+ "background_cpu_pct_before_20s": 7.9,
+ "threshold_pct": 8.0,
+ "samples": 501,
+ "bg_raw_mean_pct": 4.91,
+ "visible_bg_top3_mean_pct": 0.88,
+ "visible_bg_top3_max_pct": 10.9,
+ "judged_on": "rolling mean of 4 samples (about 10 s) of total minus measurement minus monitor",
+ "bg_mean_pct": 4.97,
+ "bg_median_pct": 4.595,
+ "bg_p95_pct": 10.335,
+ "bg_max_pct": 26.7,
+ "seconds_above_threshold": 129.5,
+ "longest_run_above_threshold_s": 21.0,
+ "worst_samples": [
+  {
+   "bg_pct": 26.7,
+   "time": "2026-12-04T07:06:29",
+   "top": "(names removed)"
+  },
+  {
+   "bg_pct": 23.97,
+   "time": "2026-12-04T07:06:23",
+   "top": "(names removed)"
+  },
+  {
+   "bg_pct": 23.246666666666666,
+   "time": "2026-12-04T07:06:32",
+   "top": "(names removed)"
+  },
+  {
+   "bg_pct": 18.23,
+   "time": "2026-12-04T07:06:36",
+   "top": "(names removed)"
+  },
+  {
+   "bg_pct": 17.655,
+   "time": "2026-12-04T07:06:39",
+   "top": "(names removed)"
+  },
+  {
+   "bg_pct": 17.06,
+   "time": "2026-12-04T07:06:56",
+   "top": "(names removed)"
+  },
+  {
+   "bg_pct": 16.07,
+   "time": "2026-12-04T07:06:52",
+   "top": "(names removed)"
+  },
+  {
+   "bg_pct": 15.9025,
+   "time": "2026-12-04T07:06:54",
+   "top": "(names removed)"
+  }
+ ],
+ "samples_corrected_for_misattributed_llama": 0,
+ "samples_exit_or_saturation_using_visible_only": 72,
+ "trace_csv": "bg_trace_E4_a2.csv",
+ "rule": "contaminated if background CPU (\\Processor(_Total) minus measurement processes minus the monitor, % of all 20 logical CPUs) stays above 8% for more than 10 s in a row; quiet-machine floor is about 5 to 7%",
+ "verdict": "contaminated",
+ "result_of_record": true,
+ "record_rule": "4 Dec: the attempt with the lowest background mean is the result of record; usable if its mean is under 6%, otherwise rerun",
+ "label": "measured with about 5% background CPU (mean 5.0%, max 27%, 130 s above 8%)",
+ "record_status": "usable (mean under 6%)"
+}

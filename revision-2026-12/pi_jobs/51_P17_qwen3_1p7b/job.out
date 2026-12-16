@@ -1,0 +1,49 @@
+[00:47:34] === P6b qwen3 1.7B vs qwen2.5 1.5B, Q4_0: passes=5 reps=5 governor=performance ===
+qwen2.5-1.5b-instruct-q4_0.gguf bytes=1066227232 sha256=dcd819ff094852c38faba6873d8ff0c9d51eadb2844539e52042ae5d647bbfdb
+Qwen3-1.7B-Q4_0.gguf bytes=1056782912 sha256=c876f159707a4e4f70e045106c69db15bfc935a4981706fd4f65c6e7ea1e81c5
+[00:52:38] pass 1 order: qwen3:2 qwen25:3 qwen25:1 qwen3:4 qwen3:3 qwen25:4 qwen3:1 qwen25:2
+[00:55:40]   qwen3 t=2 pass=1 pos=1 pre=[46.1 0x0] post=[54.3 0x0]
+[00:57:21]   qwen25 t=3 pass=1 pos=2 pre=[51.0 0x0] post=[57.1 0x0]
+[00:59:31]   qwen25 t=1 pass=1 pos=3 pre=[52.1 0x0] post=[54.9 0x0]
+[01:01:54]   qwen3 t=4 pass=1 pos=4 pre=[50.5 0x0] post=[55.4 0x0]
+[01:04:10]   qwen3 t=3 pass=1 pos=5 pre=[51.6 0x0] post=[56.0 0x0]
+[01:06:16]   qwen25 t=4 pass=1 pos=6 pre=[51.6 0x0] post=[56.0 0x0]
+[01:09:29]   qwen3 t=1 pass=1 pos=7 pre=[52.1 0x0] post=[54.3 0x0]
+[01:11:31]   qwen25 t=2 pass=1 pos=8 pre=[51.0 0x0] post=[54.9 0x0]
+[01:11:51] pass 2 order: qwen25:2 qwen3:3 qwen3:2 qwen3:4 qwen25:1 qwen3:1 qwen25:3 qwen25:4
+[01:13:49]   qwen25 t=2 pass=2 pos=1 pre=[51.6 0x0] post=[55.4 0x0]
+[01:16:37]   qwen3 t=3 pass=2 pos=2 pre=[51.6 0x0] post=[56.5 0x0]
+[01:18:52]   qwen3 t=2 pass=2 pos=3 pre=[52.1 0x0] post=[56.5 0x0]
+[01:21:23]   qwen3 t=4 pass=2 pos=4 pre=[52.7 0x0] post=[56.5 0x0]
+[01:23:45]   qwen25 t=1 pass=2 pos=5 pre=[51.0 0x0] post=[53.8 0x0]
+[01:26:38]   qwen3 t=1 pass=2 pos=6 pre=[51.0 0x0] post=[53.2 0x0]
+[01:28:40]   qwen25 t=3 pass=2 pos=7 pre=[50.5 0x0] post=[56.5 0x0]
+[01:38:25]   qwen25 t=4 pass=2 pos=8 pre=[52.7 0x0] post=[56.0 0x0]
+[01:38:45] pass 3 order: qwen3:2 qwen25:1 qwen25:2 qwen3:3 qwen25:3 qwen3:1 qwen3:4 qwen25:4
+[01:41:49]   qwen3 t=2 pass=3 pos=1 pre=[52.1 0x0] post=[54.3 0x0]
+[01:44:16]   qwen25 t=1 pass=3 pos=2 pre=[49.9 0x0] post=[53.8 0x0]
+[01:46:30]   qwen25 t=2 pass=3 pos=3 pre=[49.9 0x0] post=[54.9 0x0]
+[01:49:00]   qwen3 t=3 pass=3 pos=4 pre=[51.0 0x0] post=[56.0 0x0]
+[01:51:05]   qwen25 t=3 pass=3 pos=5 pre=[51.0 0x0] post=[56.0 0x0]
+[01:53:56]   qwen3 t=1 pass=3 pos=6 pre=[52.1 0x0] post=[53.8 0x0]
+[01:56:28]   qwen3 t=4 pass=3 pos=7 pre=[50.5 0x0] post=[56.0 0x0]
+[01:58:38]   qwen25 t=4 pass=3 pos=8 pre=[52.1 0x0] post=[54.9 0x0]
+[01:58:58] pass 4 order: qwen25:1 qwen25:2 qwen3:4 qwen3:2 qwen3:1 qwen25:3 qwen3:3 qwen25:4
+[02:01:18]   qwen25 t=1 pass=4 pos=1 pre=[52.1 0x0] post=[53.2 0x0]
+[02:03:26]   qwen25 t=2 pass=4 pos=2 pre=[50.5 0x0] post=[54.9 0x0]
+[02:06:13]   qwen3 t=4 pass=4 pos=3 pre=[51.0 0x0] post=[55.4 0x0]
+[02:09:01]   qwen3 t=2 pass=4 pos=4 pre=[51.6 0x0] post=[56.0 0x0]
+[02:11:51]   qwen3 t=1 pass=4 pos=5 pre=[51.6 0x0] post=[53.2 0x0]
+[02:14:18]   qwen25 t=3 pass=4 pos=6 pre=[50.5 0x0] post=[55.4 0x0]
+[02:16:42]   qwen3 t=3 pass=4 pos=7 pre=[51.6 0x0] post=[56.5 0x0]
+[02:19:03]   qwen25 t=4 pass=4 pos=8 pre=[52.1 0x0] post=[55.4 0x0]
+[02:19:23] pass 5 order: qwen25:2 qwen3:1 qwen25:3 qwen3:3 qwen25:1 qwen3:2 qwen25:4 qwen3:4
+[02:21:02]   qwen25 t=2 pass=5 pos=1 pre=[52.1 0x0] post=[56.5 0x0]
+[02:24:01]   qwen3 t=1 pass=5 pos=2 pre=[51.6 0x0] post=[53.8 0x0]
+[02:26:04]   qwen25 t=3 pass=5 pos=3 pre=[49.9 0x0] post=[55.4 0x0]
+[02:28:24]   qwen3 t=3 pass=5 pos=4 pre=[52.1 0x0] post=[56.0 0x0]
+[02:30:49]   qwen25 t=1 pass=5 pos=5 pre=[51.6 0x0] post=[53.8 0x0]
+[02:33:04]   qwen3 t=2 pass=5 pos=6 pre=[49.9 0x0] post=[55.4 0x0]
+[02:35:23]   qwen25 t=4 pass=5 pos=7 pre=[51.6 0x0] post=[56.0 0x0]
+[02:37:53]   qwen3 t=4 pass=5 pos=8 pre=[52.1 0x0] post=[56.5 0x0]
+[02:38:13] === DONE ===

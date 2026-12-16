@@ -1,0 +1,111 @@
+[00:47:34] === P6b qwen3 1.7B vs qwen2.5 1.5B, Q4_0: passes=5 reps=5 governor=performance ===
+qwen2.5-1.5b-instruct-q4_0.gguf bytes=1066227232 sha256=dcd819ff094852c38faba6873d8ff0c9d51eadb2844539e52042ae5d647bbfdb
+Qwen3-1.7B-Q4_0.gguf bytes=1056782912 sha256=c876f159707a4e4f70e045106c69db15bfc935a4981706fd4f65c6e7ea1e81c5
+error: invalid parameter for argument: --version
+usage: /home/manu/llm/llama.cpp/build/bin/llama-bench [options]
+
+options:
+  -h, --help
+  --numa <distribute|isolate|numactl>         numa mode (default: disabled)
+  -r, --repetitions <n>                       number of times to repeat each test (default: 5)
+  --prio <-1|0|1|2|3>                         process/thread priority (default: 0)
+  --delay <0...N> (seconds)                   delay between each test (default: 0)
+  -o, --output <csv|json|jsonl|md|sql>        output format printed to stdout (default: md)
+  -oe, --output-err <csv|json|jsonl|md|sql>   output format printed to stderr (default: none)
+  --list-devices                              list available devices and exit
+  -v, --verbose                               verbose output
+  --progress                                  print test progress indicators
+  --no-warmup                                 skip warmup runs before benchmarking
+  -fitt, --fit-target <MiB>                   fit model to device memory with this margin per device in MiB (default: off)
+  -fitc, --fit-ctx <n>                        minimum ctx size for --fit-target (default: 4096)
+
+test parameters:
+  -m, --model <filename>                      (default: models/7B/ggml-model-q4_0.gguf)
+  -hf, -hfr, --hf-repo <user>/<model>[:quant] Hugging Face model repository; quant is optional, case-insensitive
+                                              default to Q4_K_M, or falls back to the first file in the repo if Q4_K_M doesn't exist.
+                                              example: ggml-org/GLM-4.7-Flash-GGUF:Q4_K_M
+                                              (default: unused)
+  -hff, --hf-file <file>                      Hugging Face model file. If specified, it will override the quant in --hf-repo
+                                              (default: unused)
+  -hft, --hf-token <token>                    Hugging Face access token
+                                              (default: value from HF_TOKEN environment variable)
+  --offline                                   Offline mode: forces use of cache, prevents network access
+                                              (default: disabled)
+  -p, --n-prompt <n>                          (default: 512)
+  -n, --n-gen <n>                             (default: 128)
+  -pg <pp,tg>                                 (default: )
+  -d, --n-depth <n>                           (default: 0)
+  -b, --batch-size <n>                        (default: 2048)
+  -ub, --ubatch-size <n>                      (default: 512)
+  -ctk, --cache-type-k <t>                    (default: f16)
+  -ctv, --cache-type-v <t>                    (default: f16)
+  -t, --threads <n>                           (default: 4)
+  -C, --cpu-mask <hex,hex>                    (default: 0x0)
+  --cpu-strict <0|1>                          (default: 0)
+  --poll <0...100>                            (default: 50)
+  -ngl, --n-gpu-layers <n>                    (default: -1)
+  -ncmoe, --n-cpu-moe <n>                     (default: 0)
+  -sm, --split-mode <none|layer|row|tensor>   (default: layer)
+  -mg, --main-gpu <i>                         (default: 0)
+  -nkvo, --no-kv-offload <0|1>                (default: 0)
+  -fa, --flash-attn <on|off|auto>             (default: auto)
+  -dev, --device <dev0/dev1/...>              (default: auto)
+  -lm, --load-mode <none|mmap|mlock|dio>      (default: mmap)
+  -mmp, --mmap <0|1>                          (DEPRECATED IN FAVOUR OF --load-mode)
+  -dio, --direct-io <0|1>                     (DEPRECATED IN FAVOUR OF --load-mode)
+  -embd, --embeddings <0|1>                   (default: 0)
+  -ts, --tensor-split <ts0/ts1/..>            (default: 0)
+  -ot --override-tensor <tensor name pattern>=<buffer type>;...
+                                              (default: disabled)
+  -nopo, --no-op-offload <0|1>                (default: 0)
+  --no-host <0|1>                             (default: 0)
+
+Multiple values can be given for each parameter by separating them with ','
+or by specifying the parameter multiple times. Ranges can be given as
+'first-last' or 'first-last+step' or 'first-last*mult'.
+[00:52:38] pass 1 order: qwen3:2 qwen25:3 qwen25:1 qwen3:4 qwen3:3 qwen25:4 qwen3:1 qwen25:2
+[00:55:40]   qwen3 t=2 pass=1 pos=1 pre=[46.1 0x0] post=[54.3 0x0]
+[00:57:21]   qwen25 t=3 pass=1 pos=2 pre=[51.0 0x0] post=[57.1 0x0]
+[00:59:31]   qwen25 t=1 pass=1 pos=3 pre=[52.1 0x0] post=[54.9 0x0]
+[01:01:54]   qwen3 t=4 pass=1 pos=4 pre=[50.5 0x0] post=[55.4 0x0]
+[01:04:10]   qwen3 t=3 pass=1 pos=5 pre=[51.6 0x0] post=[56.0 0x0]
+[01:06:16]   qwen25 t=4 pass=1 pos=6 pre=[51.6 0x0] post=[56.0 0x0]
+[01:09:29]   qwen3 t=1 pass=1 pos=7 pre=[52.1 0x0] post=[54.3 0x0]
+[01:11:31]   qwen25 t=2 pass=1 pos=8 pre=[51.0 0x0] post=[54.9 0x0]
+[01:11:51] pass 2 order: qwen25:2 qwen3:3 qwen3:2 qwen3:4 qwen25:1 qwen3:1 qwen25:3 qwen25:4
+[01:13:49]   qwen25 t=2 pass=2 pos=1 pre=[51.6 0x0] post=[55.4 0x0]
+[01:16:37]   qwen3 t=3 pass=2 pos=2 pre=[51.6 0x0] post=[56.5 0x0]
+[01:18:52]   qwen3 t=2 pass=2 pos=3 pre=[52.1 0x0] post=[56.5 0x0]
+[01:21:23]   qwen3 t=4 pass=2 pos=4 pre=[52.7 0x0] post=[56.5 0x0]
+[01:23:45]   qwen25 t=1 pass=2 pos=5 pre=[51.0 0x0] post=[53.8 0x0]
+[01:26:38]   qwen3 t=1 pass=2 pos=6 pre=[51.0 0x0] post=[53.2 0x0]
+[01:28:40]   qwen25 t=3 pass=2 pos=7 pre=[50.5 0x0] post=[56.5 0x0]
+[01:38:25]   qwen25 t=4 pass=2 pos=8 pre=[52.7 0x0] post=[56.0 0x0]
+[01:38:45] pass 3 order: qwen3:2 qwen25:1 qwen25:2 qwen3:3 qwen25:3 qwen3:1 qwen3:4 qwen25:4
+[01:41:49]   qwen3 t=2 pass=3 pos=1 pre=[52.1 0x0] post=[54.3 0x0]
+[01:44:16]   qwen25 t=1 pass=3 pos=2 pre=[49.9 0x0] post=[53.8 0x0]
+[01:46:30]   qwen25 t=2 pass=3 pos=3 pre=[49.9 0x0] post=[54.9 0x0]
+[01:49:00]   qwen3 t=3 pass=3 pos=4 pre=[51.0 0x0] post=[56.0 0x0]
+[01:51:05]   qwen25 t=3 pass=3 pos=5 pre=[51.0 0x0] post=[56.0 0x0]
+[01:53:56]   qwen3 t=1 pass=3 pos=6 pre=[52.1 0x0] post=[53.8 0x0]
+[01:56:28]   qwen3 t=4 pass=3 pos=7 pre=[50.5 0x0] post=[56.0 0x0]
+[01:58:38]   qwen25 t=4 pass=3 pos=8 pre=[52.1 0x0] post=[54.9 0x0]
+[01:58:58] pass 4 order: qwen25:1 qwen25:2 qwen3:4 qwen3:2 qwen3:1 qwen25:3 qwen3:3 qwen25:4
+[02:01:18]   qwen25 t=1 pass=4 pos=1 pre=[52.1 0x0] post=[53.2 0x0]
+[02:03:26]   qwen25 t=2 pass=4 pos=2 pre=[50.5 0x0] post=[54.9 0x0]
+[02:06:13]   qwen3 t=4 pass=4 pos=3 pre=[51.0 0x0] post=[55.4 0x0]
+[02:09:01]   qwen3 t=2 pass=4 pos=4 pre=[51.6 0x0] post=[56.0 0x0]
+[02:11:51]   qwen3 t=1 pass=4 pos=5 pre=[51.6 0x0] post=[53.2 0x0]
+[02:14:18]   qwen25 t=3 pass=4 pos=6 pre=[50.5 0x0] post=[55.4 0x0]
+[02:16:42]   qwen3 t=3 pass=4 pos=7 pre=[51.6 0x0] post=[56.5 0x0]
+[02:19:03]   qwen25 t=4 pass=4 pos=8 pre=[52.1 0x0] post=[55.4 0x0]
+[02:19:23] pass 5 order: qwen25:2 qwen3:1 qwen25:3 qwen3:3 qwen25:1 qwen3:2 qwen25:4 qwen3:4
+[02:21:02]   qwen25 t=2 pass=5 pos=1 pre=[52.1 0x0] post=[56.5 0x0]
+[02:24:01]   qwen3 t=1 pass=5 pos=2 pre=[51.6 0x0] post=[53.8 0x0]
+[02:26:04]   qwen25 t=3 pass=5 pos=3 pre=[49.9 0x0] post=[55.4 0x0]
+[02:28:24]   qwen3 t=3 pass=5 pos=4 pre=[52.1 0x0] post=[56.0 0x0]
+[02:30:49]   qwen25 t=1 pass=5 pos=5 pre=[51.6 0x0] post=[53.8 0x0]
+[02:33:04]   qwen3 t=2 pass=5 pos=6 pre=[49.9 0x0] post=[55.4 0x0]
+[02:35:23]   qwen25 t=4 pass=5 pos=7 pre=[51.6 0x0] post=[56.0 0x0]
+[02:37:53]   qwen3 t=4 pass=5 pos=8 pre=[52.1 0x0] post=[56.5 0x0]
+[02:38:13] === DONE ===

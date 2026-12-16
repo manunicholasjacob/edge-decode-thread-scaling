@@ -1,0 +1,26 @@
+[16:43:23] === E1 pi headroom: bytes=491400032 sha=74a4da8c9fdb passes=4 reps=10 ===
+[16:43:23] pass 1 order: A_t3_free C_t4_free B_t3_loaded U_t3_free D_t4_loaded
+[16:44:30]   A_t3_free pass=1 pos=1 pre=[47.7 0x0] post=[59.8 0x0]
+[16:46:04]   C_t4_free pass=1 pos=2 pre=[49.9 0x0] post=[59.8 0x0]
+[16:47:42]   B_t3_loaded pass=1 pos=3 pre=[51.6 0x0] post=[62.6 0x0]
+[16:49:19]   U_t3_free pass=1 pos=4 pre=[51.6 0x0] post=[59.8 0x0]
+[16:54:18]   D_t4_loaded pass=1 pos=5 pre=[52.1 0x0] post=[58.2 0x0]
+[16:54:48] pass 2 order: C_t4_free A_t3_free U_t3_free B_t3_loaded D_t4_loaded
+[16:55:52]   C_t4_free pass=2 pos=1 pre=[51.0 0x0] post=[62.0 0x0]
+[16:57:29]   A_t3_free pass=2 pos=2 pre=[51.0 0x0] post=[60.4 0x0]
+[16:59:06]   U_t3_free pass=2 pos=3 pre=[51.0 0x0] post=[59.8 0x0]
+[17:00:44]   B_t3_loaded pass=2 pos=4 pre=[52.1 0x0] post=[62.6 0x0]
+[17:05:43]   D_t4_loaded pass=2 pos=5 pre=[52.7 0x0] post=[57.1 0x0]
+[17:06:14] pass 3 order: C_t4_free A_t3_free B_t3_loaded D_t4_loaded U_t3_free
+[17:07:18]   C_t4_free pass=3 pos=1 pre=[51.6 0x0] post=[60.4 0x0]
+[17:08:54]   A_t3_free pass=3 pos=2 pre=[51.6 0x0] post=[60.4 0x0]
+[17:10:33]   B_t3_loaded pass=3 pos=3 pre=[52.7 0x0] post=[63.7 0x0]
+[17:15:32]   D_t4_loaded pass=3 pos=4 pre=[52.1 0x0] post=[56.0 0x0]
+[17:17:09]   U_t3_free pass=3 pos=5 pre=[49.4 0x0] post=[59.3 0x0]
+[17:17:39] pass 4 order: D_t4_loaded A_t3_free C_t4_free B_t3_loaded U_t3_free
+[17:22:08]   D_t4_loaded pass=4 pos=1 pre=[51.6 0x0] post=[57.6 0x0]
+[17:23:44]   A_t3_free pass=4 pos=2 pre=[50.5 0x0] post=[59.3 0x0]
+[17:25:19]   C_t4_free pass=4 pos=3 pre=[50.5 0x0] post=[60.9 0x0]
+[17:26:57]   B_t3_loaded pass=4 pos=4 pre=[52.7 0x0] post=[63.1 0x0]
+[17:28:34]   U_t3_free pass=4 pos=5 pre=[52.1 0x0] post=[59.8 0x0]
+[17:29:04] === E1 DONE ===

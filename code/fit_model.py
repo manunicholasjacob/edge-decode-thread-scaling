@@ -30,6 +30,8 @@ import itertools
 import json
 import os
 
+from streamed_bytes import streamed  # bytes decode streams per token (6 Dec 2026; was file size)
+
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PERF = os.path.join(HERE, "data", "homo_perf.jsonl")
 SWEEP = os.path.join(HERE, "data", "homo_sweep.jsonl")
@@ -60,7 +62,7 @@ for line in [l for f in (PERF, PERF15) for l in open(f)]:
     if not v or len(v) < 4:
         continue
     tp = {t: v[t]["tok_s"] for t in THREADS}
-    art.append(dict(tag=p["tag"], params=p["params_B"], B=float(p["bytes"]),
+    art.append(dict(tag=p["tag"], params=p["params_B"], B=float(streamed(p["sha256"])),
                     I=p["inst_per_token"], ipc=p["ipc_decode"], tp=tp,
                     peak=max(tp, key=tp.get)))
 

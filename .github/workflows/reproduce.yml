@@ -51,3 +51,25 @@ jobs:
           git diff --exit-code
       - name: README numbers that the macro scripts do not write
         run: python code/check_readme_numbers.py
+
+  revision:
+    # The records added for the revised manuscript (revision-2026-12/): regenerate the
+    # analysis summaries and the three revision macro files, then require no diff.
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.14"
+      - name: Regenerate the revision summaries and macros (standard library only)
+        run: |
+          python revision-2026-12/A_reanalysis/reanalyze.py
+          python revision-2026-12/A_reanalysis/cell_level.py
+          python revision-2026-12/clean7b_5dec/analyze_clean7b.py
+          python revision-2026-12/clean7b_5dec/gen_numbers_repeat.py
+          python revision-2026-12/gen_numbers_rev.py
+          python revision-2026-12/gen_numbers_dram.py
+      - name: The committed files must equal the regenerated ones
+        run: |
+          git status --porcelain
+          git diff --exit-code

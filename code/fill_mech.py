@@ -16,6 +16,10 @@ The differential also validates the old numbers rather than discarding them. On
 the six formats both methods cover the two agree at r=+1.00 and differ by at
 most 7%, four of the six lower, as removing a fixed overhead predicts.
 
+Bytes per token are the bytes decode streams (streamed_bytes.py, from each file's GGUF header: the
+token-embedding table is left out when the file also stores a separate output matrix), not the file size
+(changed 6 Dec 2026 for the JPDC revision; with file size the 0.5B row reads -0.62 and +0.50).
+
 Outputs paper/numbers_mech.tex.
 """
 import collections
@@ -23,6 +27,8 @@ import json
 import math
 import os
 import statistics as st
+
+from streamed_bytes import streamed
 
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PERF = os.path.join(HERE, "data", "homo_perf.jsonl")
@@ -91,7 +97,7 @@ for k in sorted(perf, key=lambda k: (k[0], perf[k]["inst_per_token"])):
     decline = 100 * (1 - tp[4] / tp[peak])
     recs.append(dict(params=k[0], tag=k[1], inst=p["inst_per_token"],
                      ipc=p["ipc_decode"], miss=p.get("cache_misses_per_token"),
-                     bytes=p["bytes"], peak=peak, decline=decline,
+                     bytes=streamed(p["sha256"]), peak=peak, decline=decline,
                      matched=matched))
     rows.append("%s %s & %.3f & %.2f & \\textbf{%d} & %.1f\\%% \\\\" % (
         ("%.1f" % k[0]).rstrip("0").rstrip(".") + "\\,B",

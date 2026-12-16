@@ -5,9 +5,12 @@
 Measurement artifact for **"Use More Threads, Not Fewer: Thread Scaling for LLM
 Decode on Hybrid and Homogeneous Edge CPUs"**.
 
-**Status, 10 December 2026:** not under review. IEEE Transactions on Parallel and
-Distributed Systems rejected the manuscript on 2 December 2026, and it is being revised
-for a journal.
+**Status, 16 December 2026:** IEEE Transactions on Parallel and Distributed Systems
+rejected the first version on 2 December 2026. A revised manuscript was submitted to a
+journal on 15 December 2026. The records and scripts it adds are in
+[`revision-2026-12/`](revision-2026-12/README.md), and
+[`revision-2026-12/ARTIFACT_MAP.md`](revision-2026-12/ARTIFACT_MAP.md) maps each of its
+tables and figures to records, script and macro file.
 
 Everything the paper claims about thread scaling is recomputed from the records
 in `data/` by the scripts in `code/`. Nothing in the tables or figures is typed
@@ -128,6 +131,20 @@ wall-clock duration exceeds twice the median duration of the cells at its own
 thread count. 68 of 75 cells survive. The seven excluded cells are listed
 individually in `data/README.md`, and five of them returned medians inside the
 normal range, which is why a median-based filter would not have caught them.
+
+## Records added for the revision
+
+`revision-2026-12/` holds the experiments run for the revised manuscript: a Pi
+spare-core and oversubscription test (E1), Pi decode at three KV-cache depths (E2),
+separate prefill and decode thread counts with per-token latency (E3), P-core pinning
+with a frequency log on the laptop (E4), a clean rerun of the 7.6B grid, measured DRAM
+traffic on the Pi, and a cluster bootstrap over passes for the first version's records.
+Its README lists the commands that regenerate the three revision macro files.
+
+Since the revision, `code/fill_mech.py` and `code/fit_model.py` use the bytes decode
+streams per token (`code/streamed_bytes.py`, from each file's GGUF header) instead of the
+file size. Only byte-derived numbers in `paper/numbers_mech.tex` and
+`paper/numbers_model.tex` changed.
 
 ## What is not recomputable from this repository
 

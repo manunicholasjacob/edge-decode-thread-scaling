@@ -1,0 +1,16 @@
+qwen25 decode 1 median_of_pass_medians=23.70 passes=5
+qwen25 decode 2 median_of_pass_medians=22.57 passes=5
+qwen25 decode 3 median_of_pass_medians=19.60 passes=5
+qwen25 decode 4 median_of_pass_medians=18.55 passes=5
+qwen25 prefill 1 median_of_pass_medians=81.06 passes=5
+qwen25 prefill 2 median_of_pass_medians=140.98 passes=5
+qwen25 prefill 3 median_of_pass_medians=196.99 passes=5
+qwen25 prefill 4 median_of_pass_medians=232.18 passes=5
+qwen3 decode 1 median_of_pass_medians=18.69 passes=5
+qwen3 decode 2 median_of_pass_medians=17.87 passes=5
+qwen3 decode 3 median_of_pass_medians=16.16 passes=5
+qwen3 decode 4 median_of_pass_medians=14.17 passes=5
+qwen3 prefill 1 median_of_pass_medians=64.35 passes=5
+qwen3 prefill 2 median_of_pass_medians=116.84 passes=5
+qwen3 prefill 3 median_of_pass_medians=155.71 passes=5
+qwen3 prefill 4 median_of_pass_medians=181.57 passes=5

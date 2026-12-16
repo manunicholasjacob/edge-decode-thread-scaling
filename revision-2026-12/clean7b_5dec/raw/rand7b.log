@@ -1,0 +1,293 @@
+[11:50:46] === randomized 7B sweep (resume copy): 5 passes, r=3, 20s cooldown ===
+[11:51:02] [qwen7b] 0 cells already measured; continuing
+[11:51:02] [qwen7b] download
+[12:00:57] [qwen7b] bytes=4683073632 sha=dfce12e3862a
+[12:00:58] [qwen7b] pass 1 order: 12 18 5 10 8 6 14 3 7 9 2 4 20 1 16
+load_backend: loaded RPC backend from C:\llmpc\bin\ggml-rpc.dll
+load_backend: loaded CPU backend from C:\llmpc\bin\ggml-cpu-alderlake.dll
+load_backend: loaded RPC backend from C:\llmpc\bin\ggml-rpc.dll
+load_backend: loaded CPU backend from C:\llmpc\bin\ggml-cpu-alderlake.dll
+load_backend: loaded RPC backend from C:\llmpc\bin\ggml-rpc.dll
+load_backend: loaded CPU backend from C:\llmpc\bin\ggml-cpu-alderlake.dll
+load_backend: loaded RPC backend from C:\llmpc\bin\ggml-rpc.dll
+load_backend: loaded CPU backend from C:\llmpc\bin\ggml-cpu-alderlake.dll
+load_backend: loaded RPC backend from C:\llmpc\bin\ggml-rpc.dll
+load_backend: loaded CPU backend from C:\llmpc\bin\ggml-cpu-alderlake.dll
+load_backend: loaded RPC backend from C:\llmpc\bin\ggml-rpc.dll
+load_backend: loaded CPU backend from C:\llmpc\bin\ggml-cpu-alderlake.dll
+load_backend: loaded RPC backend from C:\llmpc\bin\ggml-rpc.dll
+load_backend: loaded CPU backend from C:\llmpc\bin\ggml-cpu-alderlake.dll
+load_backend: loaded RPC backend from C:\llmpc\bin\ggml-rpc.dll
+load_backend: loaded CPU backend from C:\llmpc\bin\ggml-cpu-alderlake.dll
+load_backend: loaded RPC backend from C:\llmpc\bin\ggml-rpc.dll
+load_backend: loaded CPU backend from C:\llmpc\bin\ggml-cpu-alderlake.dll
+load_backend: loaded RPC backend from C:\llmpc\bin\ggml-rpc.dll
+load_backend: loaded CPU backend from C:\llmpc\bin\ggml-cpu-alderlake.dll
+load_backend: loaded RPC backend from C:\llmpc\bin\ggml-rpc.dll
+load_backend: loaded CPU backend from C:\llmpc\bin\ggml-cpu-alderlake.dll
+load_backend: loaded RPC backend from C:\llmpc\bin\ggml-rpc.dll
+load_backend: loaded CPU backend from C:\llmpc\bin\ggml-cpu-alderlake.dll
+load_backend: loaded RPC backend from C:\llmpc\bin\ggml-rpc.dll
+load_backend: loaded CPU backend from C:\llmpc\bin\ggml-cpu-alderlake.dll
+load_backend: loaded RPC backend from C:\llmpc\bin\ggml-rpc.dll
+load_backend: loaded CPU backend from C:\llmpc\bin\ggml-cpu-alderlake.dll
+load_backend: loaded RPC backend from C:\llmpc\bin\ggml-rpc.dll
+load_backend: loaded CPU backend from C:\llmpc\bin\ggml-cpu-alderlake.dll
+[13:01:34] [qwen7b] pass 1 done
+[13:01:34] [qwen7b] pass 2 order: 14 16 18 1 20 6 2 8 5 12 3 4 7 10 9
+load_backend: loaded RPC backend from C:\llmpc\bin\ggml-rpc.dll
+load_backend: loaded CPU backend from C:\llmpc\bin\ggml-cpu-alderlake.dll
+load_backend: loaded RPC backend from C:\llmpc\bin\ggml-rpc.dll
+load_backend: loaded CPU backend from C:\llmpc\bin\ggml-cpu-alderlake.dll
+load_backend: loaded RPC backend from C:\llmpc\bin\ggml-rpc.dll
+load_backend: loaded CPU backend from C:\llmpc\bin\ggml-cpu-alderlake.dll
+load_backend: loaded RPC backend from C:\llmpc\bin\ggml-rpc.dll
+load_backend: loaded CPU backend from C:\llmpc\bin\ggml-cpu-alderlake.dll
+load_backend: loaded RPC backend from C:\llmpc\bin\ggml-rpc.dll
+load_backend: loaded CPU backend from C:\llmpc\bin\ggml-cpu-alderlake.dll
+load_backend: loaded RPC backend from C:\llmpc\bin\ggml-rpc.dll
+load_backend: loaded CPU backend from C:\llmpc\bin\ggml-cpu-alderlake.dll
+load_backend: loaded RPC backend from C:\llmpc\bin\ggml-rpc.dll
+load_backend: loaded CPU backend from C:\llmpc\bin\ggml-cpu-alderlake.dll
+load_backend: loaded RPC backend from C:\llmpc\bin\ggml-rpc.dll
+load_backend: loaded CPU backend from C:\llmpc\bin\ggml-cpu-alderlake.dll
+load_backend: loaded RPC backend from C:\llmpc\bin\ggml-rpc.dll
+load_backend: loaded CPU backend from C:\llmpc\bin\ggml-cpu-alderlake.dll
+load_backend: loaded RPC backend from C:\llmpc\bin\ggml-rpc.dll
+load_backend: loaded CPU backend from C:\llmpc\bin\ggml-cpu-alderlake.dll
+load_backend: loaded RPC backend from C:\llmpc\bin\ggml-rpc.dll
+load_backend: loaded CPU backend from C:\llmpc\bin\ggml-cpu-alderlake.dll
+load_backend: loaded RPC backend from C:\llmpc\bin\ggml-rpc.dll
+load_backend: loaded CPU backend from C:\llmpc\bin\ggml-cpu-alderlake.dll
+load_backend: loaded RPC backend from C:\llmpc\bin\ggml-rpc.dll
+load_backend: loaded CPU backend from C:\llmpc\bin\ggml-cpu-alderlake.dll
+load_backend: loaded RPC backend from C:\llmpc\bin\ggml-rpc.dll
+load_backend: loaded CPU backend from C:\llmpc\bin\ggml-cpu-alderlake.dll
+load_backend: loaded RPC backend from C:\llmpc\bin\ggml-rpc.dll
+load_backend: loaded CPU backend from C:\llmpc\bin\ggml-cpu-alderlake.dll
+[13:35:38] [qwen7b] pass 2 done
+[13:35:39] [qwen7b] pass 3 order: 7 5 2 16 3 1 14 10 18 12 20 4 6 9 8
+load_backend: loaded RPC backend from C:\llmpc\bin\ggml-rpc.dll
+load_backend: loaded CPU backend from C:\llmpc\bin\ggml-cpu-alderlake.dll
+load_backend: loaded RPC backend from C:\llmpc\bin\ggml-rpc.dll
+load_backend: loaded CPU backend from C:\llmpc\bin\ggml-cpu-alderlake.dll
+load_backend: loaded RPC backend from C:\llmpc\bin\ggml-rpc.dll
+load_backend: loaded CPU backend from C:\llmpc\bin\ggml-cpu-alderlake.dll
+load_backend: loaded RPC backend from C:\llmpc\bin\ggml-rpc.dll
+load_backend: loaded CPU backend from C:\llmpc\bin\ggml-cpu-alderlake.dll
+load_backend: loaded RPC backend from C:\llmpc\bin\ggml-rpc.dll
+load_backend: loaded CPU backend from C:\llmpc\bin\ggml-cpu-alderlake.dll
+load_backend: loaded RPC backend from C:\llmpc\bin\ggml-rpc.dll
+load_backend: loaded CPU backend from C:\llmpc\bin\ggml-cpu-alderlake.dll
+load_backend: loaded RPC backend from C:\llmpc\bin\ggml-rpc.dll
+load_backend: loaded CPU backend from C:\llmpc\bin\ggml-cpu-alderlake.dll
+load_backend: loaded RPC backend from C:\llmpc\bin\ggml-rpc.dll
+load_backend: loaded CPU backend from C:\llmpc\bin\ggml-cpu-alderlake.dll
+load_backend: loaded RPC backend from C:\llmpc\bin\ggml-rpc.dll
+load_backend: loaded CPU backend from C:\llmpc\bin\ggml-cpu-alderlake.dll
+load_backend: loaded RPC backend from C:\llmpc\bin\ggml-rpc.dll
+load_backend: loaded CPU backend from C:\llmpc\bin\ggml-cpu-alderlake.dll
+load_backend: loaded RPC backend from C:\llmpc\bin\ggml-rpc.dll
+load_backend: loaded CPU backend from C:\llmpc\bin\ggml-cpu-alderlake.dll
+load_backend: loaded RPC backend from C:\llmpc\bin\ggml-rpc.dll
+load_backend: loaded CPU backend from C:\llmpc\bin\ggml-cpu-alderlake.dll
+load_backend: loaded RPC backend from C:\llmpc\bin\ggml-rpc.dll
+load_backend: loaded CPU backend from C:\llmpc\bin\ggml-cpu-alderlake.dll
+load_backend: loaded RPC backend from C:\llmpc\bin\ggml-rpc.dll
+load_backend: loaded CPU backend from C:\llmpc\bin\ggml-cpu-alderlake.dll
+load_backend: loaded RPC backend from C:\llmpc\bin\ggml-rpc.dll
+load_backend: loaded CPU backend from C:\llmpc\bin\ggml-cpu-alderlake.dll
+[14:04:23] [qwen7b] pass 3 done
+[14:04:23] [qwen7b] pass 4 order: 5 8 20 18 1 6 3 16 4 12 9 10 14 2 7
+[14:46:58] === randomized 7B sweep (resume copy): 5 passes, r=3, 20s cooldown ===
+[14:47:09] [qwen7b] 45 cells already measured; continuing
+[14:47:09] [qwen7b] both shards already on disk, skipping download
+[14:47:34] [qwen7b] bytes=4683073632 sha=dfce12e3862a
+[14:47:34] [qwen7b] pass 1 order: 12 18 5 10 8 6 14 3 7 9 2 4 20 1 16
+[14:47:35] [qwen7b] pass 1 t=12 already measured; skipped
+[14:47:35] [qwen7b] pass 1 t=18 already measured; skipped
+[14:47:36] [qwen7b] pass 1 t=5 already measured; skipped
+[14:47:36] [qwen7b] pass 1 t=10 already measured; skipped
+[14:47:37] [qwen7b] pass 1 t=8 already measured; skipped
+[14:47:37] [qwen7b] pass 1 t=6 already measured; skipped
+[14:47:37] [qwen7b] pass 1 t=14 already measured; skipped
+[14:47:38] [qwen7b] pass 1 t=3 already measured; skipped
+[14:47:38] [qwen7b] pass 1 t=7 already measured; skipped
+[14:47:39] [qwen7b] pass 1 t=9 already measured; skipped
+[14:47:39] [qwen7b] pass 1 t=2 already measured; skipped
+[14:47:39] [qwen7b] pass 1 t=4 already measured; skipped
+[14:47:40] [qwen7b] pass 1 t=20 already measured; skipped
+[14:47:40] [qwen7b] pass 1 t=1 already measured; skipped
+[14:47:40] [qwen7b] pass 1 t=16 already measured; skipped
+[14:47:41] [qwen7b] pass 1 done
+[14:47:41] [qwen7b] pass 2 order: 14 16 18 1 20 6 2 8 5 12 3 4 7 10 9
+[14:47:41] [qwen7b] pass 2 t=14 already measured; skipped
+[14:47:42] [qwen7b] pass 2 t=16 already measured; skipped
+[14:47:42] [qwen7b] pass 2 t=18 already measured; skipped
+[14:47:42] [qwen7b] pass 2 t=1 already measured; skipped
+[14:47:43] [qwen7b] pass 2 t=20 already measured; skipped
+[14:47:43] [qwen7b] pass 2 t=6 already measured; skipped
+[14:47:43] [qwen7b] pass 2 t=2 already measured; skipped
+[14:47:43] [qwen7b] pass 2 t=8 already measured; skipped
+[14:47:44] [qwen7b] pass 2 t=5 already measured; skipped
+[14:47:44] [qwen7b] pass 2 t=12 already measured; skipped
+[14:47:44] [qwen7b] pass 2 t=3 already measured; skipped
+[14:47:44] [qwen7b] pass 2 t=4 already measured; skipped
+[14:47:45] [qwen7b] pass 2 t=7 already measured; skipped
+[14:47:45] [qwen7b] pass 2 t=10 already measured; skipped
+[14:47:45] [qwen7b] pass 2 t=9 already measured; skipped
+[14:47:45] [qwen7b] pass 2 done
+[14:47:45] [qwen7b] pass 3 order: 7 5 2 16 3 1 14 10 18 12 20 4 6 9 8
+[14:47:45] [qwen7b] pass 3 t=7 already measured; skipped
+[14:47:45] [qwen7b] pass 3 t=5 already measured; skipped
+[14:47:45] [qwen7b] pass 3 t=2 already measured; skipped
+[14:47:46] [qwen7b] pass 3 t=16 already measured; skipped
+[14:47:46] [qwen7b] pass 3 t=3 already measured; skipped
+[14:47:46] [qwen7b] pass 3 t=1 already measured; skipped
+[14:47:46] [qwen7b] pass 3 t=14 already measured; skipped
+[14:47:46] [qwen7b] pass 3 t=10 already measured; skipped
+[14:47:46] [qwen7b] pass 3 t=18 already measured; skipped
+[14:47:46] [qwen7b] pass 3 t=12 already measured; skipped
+[14:47:46] [qwen7b] pass 3 t=20 already measured; skipped
+[14:47:46] [qwen7b] pass 3 t=4 already measured; skipped
+[14:47:47] [qwen7b] pass 3 t=6 already measured; skipped
+[14:47:47] [qwen7b] pass 3 t=9 already measured; skipped
+[14:47:47] [qwen7b] pass 3 t=8 already measured; skipped
+[14:47:47] [qwen7b] pass 3 done
+[14:47:47] [qwen7b] pass 4 order: 5 8 20 18 1 6 3 16 4 12 9 10 14 2 7
+load_backend: loaded RPC backend from C:\llmpc\bin\ggml-rpc.dll
+load_backend: loaded CPU backend from C:\llmpc\bin\ggml-cpu-alderlake.dll
+load_backend: loaded RPC backend from C:\llmpc\bin\ggml-rpc.dll
+load_backend: loaded CPU backend from C:\llmpc\bin\ggml-cpu-alderlake.dll
+load_backend: loaded RPC backend from C:\llmpc\bin\ggml-rpc.dll
+load_backend: loaded CPU backend from C:\llmpc\bin\ggml-cpu-alderlake.dll
+load_backend: loaded RPC backend from C:\llmpc\bin\ggml-rpc.dll
+load_backend: loaded CPU backend from C:\llmpc\bin\ggml-cpu-alderlake.dll
+load_backend: loaded RPC backend from C:\llmpc\bin\ggml-rpc.dll
+load_backend: loaded CPU backend from C:\llmpc\bin\ggml-cpu-alderlake.dll
+load_backend: loaded RPC backend from C:\llmpc\bin\ggml-rpc.dll
+load_backend: loaded CPU backend from C:\llmpc\bin\ggml-cpu-alderlake.dll
+load_backend: loaded RPC backend from C:\llmpc\bin\ggml-rpc.dll
+load_backend: loaded CPU backend from C:\llmpc\bin\ggml-cpu-alderlake.dll
+load_backend: loaded RPC backend from C:\llmpc\bin\ggml-rpc.dll
+load_backend: loaded CPU backend from C:\llmpc\bin\ggml-cpu-alderlake.dll
+load_backend: loaded RPC backend from C:\llmpc\bin\ggml-rpc.dll
+load_backend: loaded CPU backend from C:\llmpc\bin\ggml-cpu-alderlake.dll
+load_backend: loaded RPC backend from C:\llmpc\bin\ggml-rpc.dll
+load_backend: loaded CPU backend from C:\llmpc\bin\ggml-cpu-alderlake.dll
+load_backend: loaded RPC backend from C:\llmpc\bin\ggml-rpc.dll
+load_backend: loaded CPU backend from C:\llmpc\bin\ggml-cpu-alderlake.dll
+load_backend: loaded RPC backend from C:\llmpc\bin\ggml-rpc.dll
+load_backend: loaded CPU backend from C:\llmpc\bin\ggml-cpu-alderlake.dll
+load_backend: loaded RPC backend from C:\llmpc\bin\ggml-rpc.dll
+load_backend: loaded CPU backend from C:\llmpc\bin\ggml-cpu-alderlake.dll
+load_backend: loaded RPC backend from C:\llmpc\bin\ggml-rpc.dll
+load_backend: loaded CPU backend from C:\llmpc\bin\ggml-cpu-alderlake.dll
+load_backend: loaded RPC backend from C:\llmpc\bin\ggml-rpc.dll
+load_backend: loaded CPU backend from C:\llmpc\bin\ggml-cpu-alderlake.dll
+[17:10:04] === randomized 7B sweep (resume copy): 5 passes, r=3, 20s cooldown ===
+[17:10:35] [qwen7b] 60 cells already measured; continuing
+[17:10:35] [qwen7b] both shards already on disk, skipping download
+[17:11:19] [qwen7b] bytes=4683073632 sha=dfce12e3862a
+[17:11:19] [qwen7b] pass 1 order: 12 18 5 10 8 6 14 3 7 9 2 4 20 1 16
+[17:11:20] [qwen7b] pass 1 t=12 already measured; skipped
+[17:11:20] [qwen7b] pass 1 t=18 already measured; skipped
+[17:11:20] [qwen7b] pass 1 t=5 already measured; skipped
+[17:11:21] [qwen7b] pass 1 t=10 already measured; skipped
+[17:11:21] [qwen7b] pass 1 t=8 already measured; skipped
+[17:11:21] [qwen7b] pass 1 t=6 already measured; skipped
+[17:11:22] [qwen7b] pass 1 t=14 already measured; skipped
+[17:11:22] [qwen7b] pass 1 t=3 already measured; skipped
+[17:11:22] [qwen7b] pass 1 t=7 already measured; skipped
+[17:11:22] [qwen7b] pass 1 t=9 already measured; skipped
+[17:11:23] [qwen7b] pass 1 t=2 already measured; skipped
+[17:11:23] [qwen7b] pass 1 t=4 already measured; skipped
+[17:11:23] [qwen7b] pass 1 t=20 already measured; skipped
+[17:11:24] [qwen7b] pass 1 t=1 already measured; skipped
+[17:11:24] [qwen7b] pass 1 t=16 already measured; skipped
+[17:11:24] [qwen7b] pass 1 done
+[17:11:24] [qwen7b] pass 2 order: 14 16 18 1 20 6 2 8 5 12 3 4 7 10 9
+[17:11:24] [qwen7b] pass 2 t=14 already measured; skipped
+[17:11:25] [qwen7b] pass 2 t=16 already measured; skipped
+[17:11:25] [qwen7b] pass 2 t=18 already measured; skipped
+[17:11:25] [qwen7b] pass 2 t=1 already measured; skipped
+[17:11:25] [qwen7b] pass 2 t=20 already measured; skipped
+[17:11:26] [qwen7b] pass 2 t=6 already measured; skipped
+[17:11:26] [qwen7b] pass 2 t=2 already measured; skipped
+[17:11:26] [qwen7b] pass 2 t=8 already measured; skipped
+[17:11:26] [qwen7b] pass 2 t=5 already measured; skipped
+[17:11:27] [qwen7b] pass 2 t=12 already measured; skipped
+[17:11:27] [qwen7b] pass 2 t=3 already measured; skipped
+[17:11:27] [qwen7b] pass 2 t=4 already measured; skipped
+[17:11:28] [qwen7b] pass 2 t=7 already measured; skipped
+[17:11:28] [qwen7b] pass 2 t=10 already measured; skipped
+[17:11:28] [qwen7b] pass 2 t=9 already measured; skipped
+[17:11:28] [qwen7b] pass 2 done
+[17:11:28] [qwen7b] pass 3 order: 7 5 2 16 3 1 14 10 18 12 20 4 6 9 8
+[17:11:28] [qwen7b] pass 3 t=7 already measured; skipped
+[17:11:29] [qwen7b] pass 3 t=5 already measured; skipped
+[17:11:29] [qwen7b] pass 3 t=2 already measured; skipped
+[17:11:29] [qwen7b] pass 3 t=16 already measured; skipped
+[17:11:29] [qwen7b] pass 3 t=3 already measured; skipped
+[17:11:30] [qwen7b] pass 3 t=1 already measured; skipped
+[17:11:30] [qwen7b] pass 3 t=14 already measured; skipped
+[17:11:30] [qwen7b] pass 3 t=10 already measured; skipped
+[17:11:30] [qwen7b] pass 3 t=18 already measured; skipped
+[17:11:31] [qwen7b] pass 3 t=12 already measured; skipped
+[17:11:31] [qwen7b] pass 3 t=20 already measured; skipped
+[17:11:31] [qwen7b] pass 3 t=4 already measured; skipped
+[17:11:31] [qwen7b] pass 3 t=6 already measured; skipped
+[17:11:32] [qwen7b] pass 3 t=9 already measured; skipped
+[17:11:32] [qwen7b] pass 3 t=8 already measured; skipped
+[17:11:32] [qwen7b] pass 3 done
+[17:11:32] [qwen7b] pass 4 order: 5 8 20 18 1 6 3 16 4 12 9 10 14 2 7
+[17:11:32] [qwen7b] pass 4 t=5 already measured; skipped
+[17:11:33] [qwen7b] pass 4 t=8 already measured; skipped
+[17:11:33] [qwen7b] pass 4 t=20 already measured; skipped
+[17:11:33] [qwen7b] pass 4 t=18 already measured; skipped
+[17:11:34] [qwen7b] pass 4 t=1 already measured; skipped
+[17:11:34] [qwen7b] pass 4 t=6 already measured; skipped
+[17:11:34] [qwen7b] pass 4 t=3 already measured; skipped
+[17:11:34] [qwen7b] pass 4 t=16 already measured; skipped
+[17:11:34] [qwen7b] pass 4 t=4 already measured; skipped
+[17:11:35] [qwen7b] pass 4 t=12 already measured; skipped
+[17:11:35] [qwen7b] pass 4 t=9 already measured; skipped
+[17:11:35] [qwen7b] pass 4 t=10 already measured; skipped
+[17:11:35] [qwen7b] pass 4 t=14 already measured; skipped
+[17:11:35] [qwen7b] pass 4 t=2 already measured; skipped
+[17:11:35] [qwen7b] pass 4 t=7 already measured; skipped
+[17:11:35] [qwen7b] pass 4 done
+[17:11:35] [qwen7b] pass 5 order: 3 12 1 4 2 20 14 6 5 10 18 9 7 16 8
+load_backend: loaded RPC backend from C:\llmpc\bin\ggml-rpc.dll
+load_backend: loaded CPU backend from C:\llmpc\bin\ggml-cpu-alderlake.dll
+load_backend: loaded RPC backend from C:\llmpc\bin\ggml-rpc.dll
+load_backend: loaded CPU backend from C:\llmpc\bin\ggml-cpu-alderlake.dll
+load_backend: loaded RPC backend from C:\llmpc\bin\ggml-rpc.dll
+load_backend: loaded CPU backend from C:\llmpc\bin\ggml-cpu-alderlake.dll
+load_backend: loaded RPC backend from C:\llmpc\bin\ggml-rpc.dll
+load_backend: loaded CPU backend from C:\llmpc\bin\ggml-cpu-alderlake.dll
+load_backend: loaded RPC backend from C:\llmpc\bin\ggml-rpc.dll
+load_backend: loaded CPU backend from C:\llmpc\bin\ggml-cpu-alderlake.dll
+load_backend: loaded RPC backend from C:\llmpc\bin\ggml-rpc.dll
+load_backend: loaded CPU backend from C:\llmpc\bin\ggml-cpu-alderlake.dll
+load_backend: loaded RPC backend from C:\llmpc\bin\ggml-rpc.dll
+load_backend: loaded CPU backend from C:\llmpc\bin\ggml-cpu-alderlake.dll
+load_backend: loaded RPC backend from C:\llmpc\bin\ggml-rpc.dll
+load_backend: loaded CPU backend from C:\llmpc\bin\ggml-cpu-alderlake.dll
+load_backend: loaded RPC backend from C:\llmpc\bin\ggml-rpc.dll
+load_backend: loaded CPU backend from C:\llmpc\bin\ggml-cpu-alderlake.dll
+load_backend: loaded RPC backend from C:\llmpc\bin\ggml-rpc.dll
+load_backend: loaded CPU backend from C:\llmpc\bin\ggml-cpu-alderlake.dll
+load_backend: loaded RPC backend from C:\llmpc\bin\ggml-rpc.dll
+load_backend: loaded CPU backend from C:\llmpc\bin\ggml-cpu-alderlake.dll
+load_backend: loaded RPC backend from C:\llmpc\bin\ggml-rpc.dll
+load_backend: loaded CPU backend from C:\llmpc\bin\ggml-cpu-alderlake.dll
+load_backend: loaded RPC backend from C:\llmpc\bin\ggml-rpc.dll
+load_backend: loaded CPU backend from C:\llmpc\bin\ggml-cpu-alderlake.dll
+load_backend: loaded RPC backend from C:\llmpc\bin\ggml-rpc.dll
+load_backend: loaded CPU backend from C:\llmpc\bin\ggml-cpu-alderlake.dll
+load_backend: loaded RPC backend from C:\llmpc\bin\ggml-rpc.dll
+load_backend: loaded CPU backend from C:\llmpc\bin\ggml-cpu-alderlake.dll
+[17:51:32] [qwen7b] pass 5 done
+[17:51:33] [qwen7b] DONE
+[17:51:33] === RANDOMIZED 7B SWEEP DONE ===

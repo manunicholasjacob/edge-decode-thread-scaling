@@ -1,0 +1,50 @@
+[20:39:47] === P4 ORT runtime: passes=3 reps=3 governor=performance ===
+model_int8.onnx bytes=512096557 sha256=41834041ab1b29eff9fc592f1a29a1844133aea35832ea9fa91682be13016100 url=https://huggingface.co/onnx-community/Qwen2.5-0.5B-Instruct/resolve/main/onnx/model_int8.onnx
+[0;93m2026-12-03 20:40:51.280947886 [W:onnxruntime:Default, device_discovery.cc:325 DiscoverDevicesForPlatform] GPU device discovery failed: device_discovery.cc:92 ReadFileContents Failed to open file: "/sys/class/drm/card1/device/vendor"[m
+{"smoke": true, "load_s": 2.163805413991213, "prefill_s": 0.6181452259770595, "steps": [0.25860968994675204, 0.2547603520215489, 0.2546080740285106, 0.25698880897834897, 0.25458309100940824, 0.2548632589750923, 0.25491552002495155, 0.2572677919524722], "inputs": ["input_ids", "attention_mask", "position_ids", "past_key_values.0.key", "past_key_values.0.value", "past_key_values.1.key", "past_key_values.1.value", "past_key_values.2.key", "past_key_values.2.value", "past_key_values.3.key", "past_key_values.3.value", "past_key_values.4.key", "past_key_values.4.value", "past_key_values.5.key", "past_key_values.5.value", "past_key_values.6.key", "past_key_values.6.value", "past_key_values.7.key", "past_key_values.7.value", "past_key_values.8.key", "past_key_values.8.value", "past_key_values.9.key", "past_key_values.9.value", "past_key_values.10.key", "past_key_values.10.value", "past_key_values.11.key", "past_key_values.11.value", "past_key_values.12.key", "past_key_values.12.value", "past_key_values.13.key", "past_key_values.13.value", "past_key_values.14.key", "past_key_values.14.value", "past_key_values.15.key", "past_key_values.15.value", "past_key_values.16.key", "past_key_values.16.value", "past_key_values.17.key", "past_key_values.17.value", "past_key_values.18.key", "past_key_values.18.value", "past_key_values.19.key", "past_key_values.19.value", "past_key_values.20.key", "past_key_values.20.value", "past_key_values.21.key", "past_key_values.21.value", "past_key_values.22.key", "past_key_values.22.value", "past_key_values.23.key", "past_key_values.23.value"], "n_past": 48, "maxrss_MB": 1513.65625}
+[20:41:16] pass 1 order: A_t3 B_t3_loaded D_t4_loaded T3 T1 T2 T4
+[0;93m2026-12-03 20:41:16.686734402 [W:onnxruntime:Default, device_discovery.cc:325 DiscoverDevicesForPlatform] GPU device discovery failed: device_discovery.cc:92 ReadFileContents Failed to open file: "/sys/class/drm/card1/device/vendor"[m
+[20:43:05]   A_t3 t=3 pass=1 pos=1 rc=0 pre=[46.6 0x0] post=[52.7 0x0]
+[0;93m2026-12-03 20:43:26.807691606 [W:onnxruntime:Default, device_discovery.cc:325 DiscoverDevicesForPlatform] GPU device discovery failed: device_discovery.cc:92 ReadFileContents Failed to open file: "/sys/class/drm/card1/device/vendor"[m
+[20:45:14]   B_t3_loaded t=3 pass=1 pos=2 rc=0 pre=[49.4 0x0] post=[57.1 0x0]
+[0;93m2026-12-03 20:45:36.097299054 [W:onnxruntime:Default, device_discovery.cc:325 DiscoverDevicesForPlatform] GPU device discovery failed: device_discovery.cc:92 ReadFileContents Failed to open file: "/sys/class/drm/card1/device/vendor"[m
+[20:47:36]   D_t4_loaded t=4 pass=1 pos=3 rc=0 pre=[51.6 0x0] post=[58.7 0x0]
+[0;93m2026-12-03 20:47:57.155680027 [W:onnxruntime:Default, device_discovery.cc:325 DiscoverDevicesForPlatform] GPU device discovery failed: device_discovery.cc:92 ReadFileContents Failed to open file: "/sys/class/drm/card1/device/vendor"[m
+[20:49:47]   T3 t=3 pass=1 pos=4 rc=0 pre=[52.1 0x0] post=[54.9 0x0]
+[0;93m2026-12-03 20:50:08.066962177 [W:onnxruntime:Default, device_discovery.cc:325 DiscoverDevicesForPlatform] GPU device discovery failed: device_discovery.cc:92 ReadFileContents Failed to open file: "/sys/class/drm/card1/device/vendor"[m
+[20:52:08]   T1 t=1 pass=1 pos=5 rc=0 pre=[51.0 0x0] post=[52.7 0x0]
+[0;93m2026-12-03 20:52:28.769470714 [W:onnxruntime:Default, device_discovery.cc:325 DiscoverDevicesForPlatform] GPU device discovery failed: device_discovery.cc:92 ReadFileContents Failed to open file: "/sys/class/drm/card1/device/vendor"[m
+[20:54:17]   T2 t=2 pass=1 pos=6 rc=0 pre=[49.9 0x0] post=[53.8 0x0]
+[0;93m2026-12-03 20:54:38.165623707 [W:onnxruntime:Default, device_discovery.cc:325 DiscoverDevicesForPlatform] GPU device discovery failed: device_discovery.cc:92 ReadFileContents Failed to open file: "/sys/class/drm/card1/device/vendor"[m
+[20:56:25]   T4 t=4 pass=1 pos=7 rc=0 pre=[49.9 0x0] post=[54.9 0x0]
+[20:56:45] pass 2 order: B_t3_loaded T1 A_t3 T4 T3 D_t4_loaded T2
+[0;93m2026-12-03 20:56:46.663888107 [W:onnxruntime:Default, device_discovery.cc:325 DiscoverDevicesForPlatform] GPU device discovery failed: device_discovery.cc:92 ReadFileContents Failed to open file: "/sys/class/drm/card1/device/vendor"[m
+[20:58:31]   B_t3_loaded t=3 pass=2 pos=1 rc=0 pre=[52.1 0x0] post=[58.7 0x0]
+[0;93m2026-12-03 20:58:52.007447877 [W:onnxruntime:Default, device_discovery.cc:325 DiscoverDevicesForPlatform] GPU device discovery failed: device_discovery.cc:92 ReadFileContents Failed to open file: "/sys/class/drm/card1/device/vendor"[m
+[21:00:51]   T1 t=1 pass=2 pos=2 rc=0 pre=[51.6 0x0] post=[53.2 0x0]
+[0;93m2026-12-03 21:01:11.498947341 [W:onnxruntime:Default, device_discovery.cc:325 DiscoverDevicesForPlatform] GPU device discovery failed: device_discovery.cc:92 ReadFileContents Failed to open file: "/sys/class/drm/card1/device/vendor"[m
+[21:02:59]   A_t3 t=3 pass=2 pos=3 rc=0 pre=[50.5 0x0] post=[54.9 0x0]
+[0;93m2026-12-03 21:03:19.682550488 [W:onnxruntime:Default, device_discovery.cc:325 DiscoverDevicesForPlatform] GPU device discovery failed: device_discovery.cc:92 ReadFileContents Failed to open file: "/sys/class/drm/card1/device/vendor"[m
+[21:05:11]   T4 t=4 pass=2 pos=4 rc=0 pre=[50.5 0x0] post=[55.4 0x0]
+[0;93m2026-12-03 21:05:31.918014149 [W:onnxruntime:Default, device_discovery.cc:325 DiscoverDevicesForPlatform] GPU device discovery failed: device_discovery.cc:92 ReadFileContents Failed to open file: "/sys/class/drm/card1/device/vendor"[m
+[21:07:22]   T3 t=3 pass=2 pos=5 rc=0 pre=[50.5 0x0] post=[55.4 0x0]
+[0;93m2026-12-03 21:07:43.798858622 [W:onnxruntime:Default, device_discovery.cc:325 DiscoverDevicesForPlatform] GPU device discovery failed: device_discovery.cc:92 ReadFileContents Failed to open file: "/sys/class/drm/card1/device/vendor"[m
+[21:09:43]   D_t4_loaded t=4 pass=2 pos=6 rc=0 pre=[51.0 0x0] post=[58.2 0x0]
+[0;93m2026-12-03 21:10:03.674043755 [W:onnxruntime:Default, device_discovery.cc:325 DiscoverDevicesForPlatform] GPU device discovery failed: device_discovery.cc:92 ReadFileContents Failed to open file: "/sys/class/drm/card1/device/vendor"[m
+[21:11:52]   T2 t=2 pass=2 pos=7 rc=0 pre=[51.0 0x0] post=[54.3 0x0]
+[21:12:12] pass 3 order: D_t4_loaded T1 T4 T2 A_t3 T3 B_t3_loaded
+[0;93m2026-12-03 21:12:13.371210486 [W:onnxruntime:Default, device_discovery.cc:325 DiscoverDevicesForPlatform] GPU device discovery failed: device_discovery.cc:92 ReadFileContents Failed to open file: "/sys/class/drm/card1/device/vendor"[m
+[21:14:13]   D_t4_loaded t=4 pass=3 pos=1 rc=0 pre=[51.6 0x0] post=[58.2 0x0]
+[0;93m2026-12-03 21:14:33.580235085 [W:onnxruntime:Default, device_discovery.cc:325 DiscoverDevicesForPlatform] GPU device discovery failed: device_discovery.cc:92 ReadFileContents Failed to open file: "/sys/class/drm/card1/device/vendor"[m
+[21:16:33]   T1 t=1 pass=3 pos=2 rc=0 pre=[52.1 0x0] post=[53.8 0x0]
+[0;93m2026-12-03 21:16:53.926394423 [W:onnxruntime:Default, device_discovery.cc:325 DiscoverDevicesForPlatform] GPU device discovery failed: device_discovery.cc:92 ReadFileContents Failed to open file: "/sys/class/drm/card1/device/vendor"[m
+[21:18:41]   T4 t=4 pass=3 pos=3 rc=0 pre=[49.9 0x0] post=[56.5 0x0]
+[0;93m2026-12-03 21:19:01.652892359 [W:onnxruntime:Default, device_discovery.cc:325 DiscoverDevicesForPlatform] GPU device discovery failed: device_discovery.cc:92 ReadFileContents Failed to open file: "/sys/class/drm/card1/device/vendor"[m
+[21:20:52]   T2 t=2 pass=3 pos=4 rc=0 pre=[50.5 0x0] post=[53.8 0x0]
+[0;93m2026-12-03 21:21:13.063986428 [W:onnxruntime:Default, device_discovery.cc:325 DiscoverDevicesForPlatform] GPU device discovery failed: device_discovery.cc:92 ReadFileContents Failed to open file: "/sys/class/drm/card1/device/vendor"[m
+[21:23:01]   A_t3 t=3 pass=3 pos=5 rc=0 pre=[49.4 0x0] post=[54.3 0x0]
+[0;93m2026-12-03 21:23:21.619306754 [W:onnxruntime:Default, device_discovery.cc:325 DiscoverDevicesForPlatform] GPU device discovery failed: device_discovery.cc:92 ReadFileContents Failed to open file: "/sys/class/drm/card1/device/vendor"[m
+[21:25:09]   T3 t=3 pass=3 pos=6 rc=0 pre=[50.5 0x0] post=[55.4 0x0]
+[0;93m2026-12-03 21:25:30.664637889 [W:onnxruntime:Default, device_discovery.cc:325 DiscoverDevicesForPlatform] GPU device discovery failed: device_discovery.cc:92 ReadFileContents Failed to open file: "/sys/class/drm/card1/device/vendor"[m
+[21:27:19]   B_t3_loaded t=3 pass=3 pos=7 rc=0 pre=[51.6 0x0] post=[57.6 0x0]
+[21:27:39] === DONE ===

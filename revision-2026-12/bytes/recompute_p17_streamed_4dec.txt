@@ -1,0 +1,120 @@
+====================================================================================================
+A. Per-file bytes (MB = 1e6 B)
+label                        tied      file   tensors embd     embd MB output        streamed file/str
+pi 0.5B F16                untied    1266.4    1260.5 F16        272.3 F16 272.3        988.2   1.282
+pi 0.5B Q2_K               untied     415.2     409.2 IQ4_NL      76.6 Q8_0 144.6       332.7   1.248
+pi 0.5B Q3_K_M             untied     432.0     426.1 IQ4_NL      76.6 Q8_0 144.6       349.5   1.236
+pi 0.5B Q4_0               untied     428.7     422.8 Q4_0        76.6 Q8_0 144.6       346.2   1.238
+pi+laptop 0.5B Q4_K_M      untied     491.4     485.5 Q5_0        93.6 Q8_0 144.6       391.9   1.254
+pi 0.5B Q5_0               untied     490.5     484.5 Q5_0        93.6 Q8_0 144.6       390.9   1.255
+pi 0.5B Q5_K_M             untied     522.2     516.2 Q5_1       102.1 Q8_0 144.6       414.1   1.261
+pi 0.5B Q6_K               untied     650.4     644.4 Q8_0       144.6 Q8_0 144.6       499.8   1.301
+pi 0.5B Q8_0               untied     675.7     669.8 Q8_0       144.6 Q8_0 144.6       525.1   1.287
+pi 1.5B Q2_K               untied     752.9     746.9 Q2_K        76.6 Q6_K 191.4       670.4   1.123
+pi 1.5B Q3_K_M             untied     924.5     918.5 Q3_K       100.3 Q6_K 191.4       818.2   1.130
+pi 1.5B Q4_0               untied    1066.2    1060.3 Q4_0       131.3 Q6_K 191.4       929.0   1.148
+pi+laptop 1.5B Q4_K_M      untied    1117.3    1111.4 Q4_K       131.3 Q6_K 191.4       980.1   1.140
+pi 1.5B Q5_0               untied    1259.2    1253.2 Q5_0       160.4 Q6_K 191.4      1092.8   1.152
+pi 1.5B Q5_K_M             untied    1285.5    1279.5 Q5_K       160.4 Q6_K 191.4      1119.1   1.149
+pi 1.5B Q6_K               untied    1464.2    1458.2 Q6_K       191.4 Q6_K 191.4      1266.8   1.156
+pi 1.2B Q4_0                 TIED     773.0     765.2 Q6_K       215.5 -                765.2   1.010
+pi+laptop 1.2B Q4_K_M        TIED     807.7     799.9 Q6_K       215.5 -                799.9   1.010
+pi 1.2B Q5_K_M               TIED     911.5     903.7 Q6_K       215.5 -                903.7   1.009
+pi 1.2B Q6_K                 TIED    1021.8    1014.0 Q6_K       215.5 -               1014.0   1.008
+pi 1.2B Q8_0                 TIED    1321.1    1313.3 Q8_0       279.1 -               1313.3   1.006
+laptop 3.1B Q4_K_M         untied    2104.9    2099.0 Q4_K       175.0 Q6_K 255.3      1923.9   1.094
+laptop 7.6B Q4_K_M shard1  untied    4683.1    4677.1 Q4_K       306.6 Q6_K 447.1      4370.6   1.072
+====================================================================================================
+B. Laptop: peak median x bytes / 53.9 GB/s (peak medians from A_reanalysis/results.json)
+qwen0.5b             peak t=16  122.251 tok/s  file 0.4914 GB -> 60.07 GB/s = 111.5%   streamed 0.3919 GB -> 47.91 GB/s = 88.9%   roof line 53.9/B: 109.69 -> 137.55 tok/s
+llama1.2b            peak t= 8   43.279 tok/s  file 0.8077 GB -> 34.96 GB/s = 64.9%   streamed 0.7999 GB -> 34.62 GB/s = 64.2%   roof line 53.9/B: 66.73 -> 67.39 tok/s
+qwen1.5b             peak t= 8   45.827 tok/s  file 1.1173 GB -> 51.20 GB/s = 95.0%   streamed 0.9801 GB -> 44.91 GB/s = 83.3%   roof line 53.9/B: 48.24 -> 54.99 tok/s
+qwen3b               peak t= 9   24.755 tok/s  file 2.1049 GB -> 52.11 GB/s = 96.7%   streamed 1.9239 GB -> 47.63 GB/s = 88.4%   roof line 53.9/B: 25.61 -> 28.02 tok/s
+qwen7b               peak t=14   11.162 tok/s  file 4.6831 GB -> 52.27 GB/s = 97.0%   streamed 4.3706 GB -> 48.78 GB/s = 90.5%   roof line 53.9/B: 11.51 -> 12.33 tok/s
+qwen7b_no_exclusion  peak t=14   11.033 tok/s  file 4.6831 GB -> 51.67 GB/s = 95.9%   streamed 4.3706 GB -> 48.22 GB/s = 89.5%   roof line 53.9/B: 11.51 -> 12.33 tok/s
+====================================================================================================
+C. Pi format study (fill_mech.py logic, bytes = file vs streamed)
+artifacts: 21 (all sha256-matched to a header; recorded bytes == HF file size for all)
+  Pooled      n=21  bytes=file     r(bytes,peak)=-0.26  r(bytes,decline)=+0.42
+  Pooled      n=21  bytes=streamed r(bytes,peak)=-0.25  r(bytes,decline)=+0.46
+  Fam (0.5B)  n= 9  bytes=file     r(bytes,peak)=-0.62  r(bytes,decline)=+0.50
+  Fam (0.5B)  n= 9  bytes=streamed r(bytes,peak)=-0.61  r(bytes,decline)=+0.49
+  Fif (1.5B)  n= 7  bytes=file     r(bytes,peak)=-0.74  r(bytes,decline)=+0.49
+  Fif (1.5B)  n= 7  bytes=streamed r(bytes,peak)=-0.74  r(bytes,decline)=+0.49
+  Lla (1.2B)  n= 5  bytes=file     r(bytes,peak)=-0.90  r(bytes,decline)=+0.61
+  Lla (1.2B)  n= 5  bytes=streamed r(bytes,peak)=-0.90  r(bytes,decline)=+0.61
+  pair Bytes F16/Q4_0  byte ratio file 2.954 -> streamed 2.854   MB file 1266/429 -> streamed 988/346
+  pair Inst Q5_0/Q4_0  byte ratio file 1.144 -> streamed 1.129   MB file 490/429 -> streamed 391/346
+  F16 file GB 1.27 ; beaten (fewer bytes, larger decline) 4 ; wrong-sign count 12
+  F16 streamed GB 0.99 ; beaten (fewer bytes, larger decline) 3 ; wrong-sign count 12
+====================================================================================================
+D. Two-term model, B = file vs streamed
+  B=file     n=16 hits 13/16 (fit_model loop 13, b1 6.2 BWmax 12.4) b1=6.2 GB/s BWmax=12.4 GB/s = 89% of 13.98 ; plateau 40 pts BWmax 12.4..12.4 b1 6.2..14.0
+     LOO 12/16 ; bytes-only 8/16 ; modal [(2, 8)] ; MAE 0.19 max err 1 ; ties 15/16
+     loss mean 0.59% max 5.68% ; always-4 mean 9.86%
+     Llama: predicted [3, 3, 3, 3, 3] measured [2, 1, 2, 2, 2] hits 0/5 mean loss 7.77% ; hits across plateau fits {0: 40}
+     table rows (tag, B GB, meas, pred): [('0.5 Q8_0', 0.68, 1, 2), ('0.5 Q4_0', 0.43, 2, 2), ('0.5 Q6_K', 0.65, 2, 2), ('0.5 Q3_K_M', 0.43, 2, 2), ('0.5 Q2_K', 0.42, 2, 2), ('0.5 F16', 1.27, 1, 2), ('0.5 Q4_K_M', 0.49, 3, 3), ('0.5 Q5_K_M', 0.52, 3, 3), ('0.5 Q5_0', 0.49, 3, 3), ('1.5 Q4_0', 1.07, 2, 2), ('1.5 Q4_K_M', 1.12, 2, 2), ('1.5 Q6_K', 1.46, 2, 2), ('1.5 Q5_K_M', 1.29, 2, 2), ('1.5 Q3_K_M', 0.92, 4, 3), ('1.5 Q2_K', 0.75, 4, 4), ('1.5 Q5_0', 1.26, 3, 3)]
+  B=streamed n=16 hits 13/16 (fit_model loop 13, b1 5.0 BWmax 10.0) b1=5.0 GB/s BWmax=10.0 GB/s = 72% of 13.98 ; plateau 91 pts BWmax 10.0..10.2 b1 5.0..14.0
+     LOO 12/16 ; bytes-only 8/16 ; modal [(2, 8)] ; MAE 0.19 max err 1 ; ties 15/16
+     loss mean 0.59% max 5.68% ; always-4 mean 9.86%
+     Llama: predicted [2, 2, 2, 2, 2] measured [2, 1, 2, 2, 2] hits 4/5 mean loss 0.70% ; hits across plateau fits {4: 91}
+     table rows (tag, B GB, meas, pred): [('0.5 Q8_0', 0.53, 1, 2), ('0.5 Q4_0', 0.35, 2, 2), ('0.5 Q6_K', 0.5, 2, 2), ('0.5 Q3_K_M', 0.35, 2, 2), ('0.5 Q2_K', 0.33, 2, 2), ('0.5 F16', 0.99, 1, 2), ('0.5 Q4_K_M', 0.39, 3, 3), ('0.5 Q5_K_M', 0.41, 3, 3), ('0.5 Q5_0', 0.39, 3, 3), ('1.5 Q4_0', 0.93, 2, 2), ('1.5 Q4_K_M', 0.98, 2, 2), ('1.5 Q6_K', 1.27, 2, 2), ('1.5 Q5_K_M', 1.12, 2, 2), ('1.5 Q3_K_M', 0.82, 4, 3), ('1.5 Q2_K', 0.67, 4, 4), ('1.5 Q5_0', 1.09, 3, 3)]
+====================================================================================================
+E. Pi job 50 measured traffic vs file and vs streamed
+  measured/file 0.785..0.947 (macro RatioMin/Max 78/95) ; measured/streamed 1.010..1.030
+  q05_q80   file 675.7 MB streamed 525.1 MB ; at peak t=1: file x rate 114.1% of 13.98, streamed x rate 88.7%, measured 89.5% ; median ratio file 0.79 streamed 1.017
+      t=1 tok/s 23.60 file x rate 15.95 GB/s (114.1%)  streamed x rate 12.39 GB/s (88.7%)
+      t=2 tok/s 23.07 file x rate 15.59 GB/s (111.5%)  streamed x rate 12.11 GB/s (86.6%)
+      t=3 tok/s 20.54 file x rate 13.88 GB/s (99.3%)  streamed x rate 10.79 GB/s (77.2%)
+      t=4 tok/s 18.35 file x rate 12.40 GB/s (88.7%)  streamed x rate 9.63 GB/s (68.9%)
+  q05_q40   file 428.7 MB streamed 346.2 MB ; at peak t=2: file x rate 105.5% of 13.98, streamed x rate 85.2%, measured 86.9% ; median ratio file 0.82 streamed 1.021
+      t=1 tok/s 32.01 file x rate 13.73 GB/s (98.2%)  streamed x rate 11.08 GB/s (79.3%)
+      t=2 tok/s 34.40 file x rate 14.75 GB/s (105.5%)  streamed x rate 11.91 GB/s (85.2%)
+      t=3 tok/s 31.12 file x rate 13.34 GB/s (95.4%)  streamed x rate 10.77 GB/s (77.1%)
+      t=4 tok/s 29.50 file x rate 12.65 GB/s (90.5%)  streamed x rate 10.21 GB/s (73.1%)
+  q05_q4km  file 491.4 MB streamed 391.9 MB ; at peak t=3: file x rate 97.3% of 13.98, streamed x rate 77.6%, measured 79.2% ; median ratio file 0.81 streamed 1.017
+      t=1 tok/s 16.76 file x rate 8.23 GB/s (58.9%)  streamed x rate 6.57 GB/s (47.0%)
+      t=2 tok/s 25.56 file x rate 12.56 GB/s (89.9%)  streamed x rate 10.02 GB/s (71.7%)
+      t=3 tok/s 27.67 file x rate 13.60 GB/s (97.3%)  streamed x rate 10.84 GB/s (77.6%)
+      t=4 tok/s 24.90 file x rate 12.23 GB/s (87.5%)  streamed x rate 9.76 GB/s (69.8%)
+  q15_q40   file 1066.2 MB streamed 929.0 MB ; at peak t=2: file x rate 91.9% of 13.98, streamed x rate 80.0%, measured 81.1% ; median ratio file 0.89 streamed 1.017
+      t=1 tok/s 10.33 file x rate 11.01 GB/s (78.7%)  streamed x rate 9.59 GB/s (68.6%)
+      t=2 tok/s 12.04 file x rate 12.84 GB/s (91.9%)  streamed x rate 11.19 GB/s (80.0%)
+      t=3 tok/s 10.68 file x rate 11.39 GB/s (81.5%)  streamed x rate 9.92 GB/s (71.0%)
+      t=4 tok/s 9.89 file x rate 10.54 GB/s (75.4%)  streamed x rate 9.19 GB/s (65.7%)
+  q3_q2k    file 1376.9 MB streamed 1268.8 MB ; at peak t=4: file x rate 77.1% of 13.98, streamed x rate 71.0%, measured 73.0% ; median ratio file 0.94 streamed 1.017
+      t=1 tok/s 2.58 file x rate 3.56 GB/s (25.4%)  streamed x rate 3.28 GB/s (23.5%)
+      t=2 tok/s 4.92 file x rate 6.78 GB/s (48.5%)  streamed x rate 6.24 GB/s (44.7%)
+      t=3 tok/s 6.71 file x rate 9.23 GB/s (66.0%)  streamed x rate 8.51 GB/s (60.9%)
+      t=4 tok/s 7.83 file x rate 10.78 GB/s (77.1%)  streamed x rate 9.93 GB/s (71.0%)
+====================================================================================================
+F. Pi format study: peak decode rate x bytes as a share of the 13.98 GB/s ceiling
+  0.5  F16     peak t=1 12.94 tok/s: file 117.2% streamed 91.4%   | t=1 12.94 tok/s: file 16.38 GB/s (117.2%) streamed 12.78 GB/s (91.4%)
+  0.5  Q2_K    peak t=2 31.89 tok/s: file 94.7% streamed 75.9%   | t=1 22.88 tok/s: file 9.50 GB/s (67.9%) streamed 7.61 GB/s (54.4%)
+  0.5  Q3_K_M  peak t=2 33.82 tok/s: file 104.5% streamed 84.6%   | t=1 26.58 tok/s: file 11.48 GB/s (82.2%) streamed 9.29 GB/s (66.5%)
+  0.5  Q4_0    peak t=2 34.75 tok/s: file 106.6% streamed 86.1%   | t=1 32.43 tok/s: file 13.90 GB/s (99.4%) streamed 11.23 GB/s (80.3%)
+  0.5  Q4_K_M  peak t=3 28.17 tok/s: file 99.0% streamed 79.0%   | t=1 16.93 tok/s: file 8.32 GB/s (59.5%) streamed 6.63 GB/s (47.4%)
+  0.5  Q5_0    peak t=3 28.30 tok/s: file 99.3% streamed 79.1%   | t=1 15.50 tok/s: file 7.60 GB/s (54.4%) streamed 6.06 GB/s (43.3%)
+  0.5  Q5_K_M  peak t=3 26.75 tok/s: file 99.9% streamed 79.2%   | t=1 14.65 tok/s: file 7.65 GB/s (54.7%) streamed 6.07 GB/s (43.4%)
+  0.5  Q6_K    peak t=2 24.32 tok/s: file 113.1% streamed 86.9%   | t=1 21.89 tok/s: file 14.23 GB/s (101.8%) streamed 10.94 GB/s (78.2%)
+  0.5  Q8_0    peak t=1 23.86 tok/s: file 115.3% streamed 89.6%   | t=1 23.86 tok/s: file 16.12 GB/s (115.3%) streamed 12.53 GB/s (89.6%)
+  1.24 Q4_0    peak t=2 15.20 tok/s: file 84.0% streamed 83.2%   | t=1 12.00 tok/s: file 9.27 GB/s (66.3%) streamed 9.18 GB/s (65.7%)
+  1.24 Q4_K_M  peak t=2 14.99 tok/s: file 86.6% streamed 85.7%   | t=1 10.35 tok/s: file 8.36 GB/s (59.8%) streamed 8.28 GB/s (59.2%)
+  1.24 Q5_K_M  peak t=2 12.22 tok/s: file 79.7% streamed 79.0%   | t=1 6.59 tok/s: file 6.00 GB/s (43.0%) streamed 5.95 GB/s (42.6%)
+  1.24 Q6_K    peak t=2 11.24 tok/s: file 82.1% streamed 81.5%   | t=1 6.90 tok/s: file 7.05 GB/s (50.4%) streamed 6.99 GB/s (50.0%)
+  1.24 Q8_0    peak t=1 9.50 tok/s: file 89.8% streamed 89.2%   | t=1 9.50 tok/s: file 12.55 GB/s (89.8%) streamed 12.48 GB/s (89.2%)
+  1.5  Q2_K    peak t=4 14.23 tok/s: file 76.6% streamed 68.2%   | t=1 5.19 tok/s: file 3.91 GB/s (27.9%) streamed 3.48 GB/s (24.9%)
+  1.5  Q3_K_M  peak t=4 12.85 tok/s: file 85.0% streamed 75.2%   | t=1 5.83 tok/s: file 5.39 GB/s (38.6%) streamed 4.77 GB/s (34.1%)
+  1.5  Q4_0    peak t=2 12.93 tok/s: file 98.6% streamed 85.9%   | t=1 10.62 tok/s: file 11.32 GB/s (81.0%) streamed 9.87 GB/s (70.6%)
+  1.5  Q4_K_M  peak t=2 11.60 tok/s: file 92.7% streamed 81.3%   | t=1 8.70 tok/s: file 9.72 GB/s (69.5%) streamed 8.53 GB/s (61.0%)
+  1.5  Q5_0    peak t=3 10.31 tok/s: file 92.8% streamed 80.6%   | t=1 4.67 tok/s: file 5.88 GB/s (42.1%) streamed 5.10 GB/s (36.5%)
+  1.5  Q5_K_M  peak t=2 9.75 tok/s: file 89.7% streamed 78.1%   | t=1 5.29 tok/s: file 6.80 GB/s (48.7%) streamed 5.92 GB/s (42.4%)
+  1.5  Q6_K    peak t=2 8.16 tok/s: file 85.5% streamed 74.0%   | t=1 3.56 tok/s: file 5.21 GB/s (37.3%) streamed 4.51 GB/s (32.3%)
+====================================================================================================
+G. Unrounded values behind the macros
+  qwen0.5b EstFrac file 111.4548% streamed 88.8780% ; RoofFrac (peak / (53.9/B)) file 111.4548 streamed 88.8780
+  qwen7b EstFrac file 96.9805% streamed 90.5087% ; RoofFrac (peak / (53.9/B)) file 96.9805 streamed 90.5087
+  Pooled      r(bytes,peak) -0.2584 -> -0.2523 ; r(bytes,decline) +0.4233 -> +0.4584
+  Fam (0.5B)  r(bytes,peak) -0.6179 -> -0.6137 ; r(bytes,decline) +0.4964 -> +0.4931
+  Fif (1.5B)  r(bytes,peak) -0.7404 -> -0.7391 ; r(bytes,decline) +0.4873 -> +0.4874
+  Lla (1.2B)  r(bytes,peak) -0.8977 -> -0.8977 ; r(bytes,decline) +0.6104 -> +0.6104

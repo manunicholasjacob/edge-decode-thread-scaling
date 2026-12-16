@@ -10,6 +10,8 @@ type: software
 license: MIT
 repository-code: "https://github.com/manunicholasjacob/edge-decode-thread-scaling"
 url: "https://manunicholasjacob.com/"
+version: "1.1.0"
+date-released: "2026-12-16"
 keywords:
   - "LLM inference"
   - "llama.cpp"

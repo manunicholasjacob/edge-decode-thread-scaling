@@ -1,0 +1,61 @@
+==============================================================================
+1. Laptop Qwen2.5-0.5B, randomized sweep: medians and CVs with uncertainty
+qwen0.5b   peak t=16 med 122.25  CVpk 2.7 [[1.997, 3.164]]  CV20 31.0 [[9.831, 49.382]]  ratio 11.30 [[3.419, 16.567]]  LOPO [12.63, 5.23, 13.73, 11.92, 11.6]
+  t= 1 median   27.0 [25.357, 27.977]  CV   6.1 [3.502, 7.158]  per-pass medians [25.7, 25.4, 23.8, 28.2, 28.0]
+  t= 2 median   52.2 [51.154, 52.739]  CV   1.8 [0.945, 2.333]  per-pass medians [53.2, 50.5, 52.7, 52.0, 51.6]
+  t= 3 median   71.8 [70.208, 73.196]  CV   3.5 [2.181, 4.115]  per-pass medians [73.4, 70.2, 71.8, 72.0, 67.1]
+  t= 4 median   84.2 [83.498, 84.744]  CV   2.4 [1.64, 2.821]  per-pass medians [84.2, 84.2, 87.2, 84.4, 82.6]
+  t= 5 median   93.0 [89.951, 94.323]  CV   7.8 [2.116, 10.191]  per-pass medians [86.4, 94.7, 92.0, 93.9, 94.3]
+  t= 6 median   99.7 [96.502, 102.322]  CV   6.9 [1.837, 10.621]  per-pass medians [96.5, 96.4, 99.7, 100.2, 103.9]
+  t= 7 median  106.8 [105.388, 108.675]  CV   7.5 [1.299, 12.156]  per-pass medians [105.4, 106.9, 110.1, 104.8, 106.8]
+  t= 8 median  109.8 [105.255, 112.065]  CV   7.4 [1.29, 11.15]  per-pass medians [102.9, 105.3, 112.1, 112.1, 110.5]
+  t= 9 median  115.1 [114.892, 116.722]  CV   0.7 [0.361, 0.857]  per-pass medians [115.0, 115.3, 114.9, 116.9, 114.6]
+  t=10 median  117.6 [108.284, 118.926]  CV   9.8 [0.683, 15.14]  per-pass medians [101.8, 114.3, 118.4, 118.3, 119.1]
+  t=12 median  119.8 [109.534, 121.322]  CV  11.3 [0.773, 17.374]  per-pass medians [103.9, 109.5, 121.0, 122.3, 121.3]
+  t=14 median  120.3 [117.964, 120.778]  CV   4.8 [2.41, 6.593]  per-pass medians [118.0, 123.6, 118.2, 120.7, 120.3]
+  t=16 median  122.3 [120.319, 125.209]  CV   2.7 [1.999, 3.164]  per-pass medians [125.8, 125.2, 119.7, 122.2, 122.2]
+  t=18 median  116.8 [71.883, 119.21]  CV  29.4 [1.623, 39.52]  per-pass medians [50.7, 71.9, 119.2, 119.1, 122.1]
+  t=20 median   96.8 [47.218, 108.541]  CV  31.0 [9.887, 49.382]  per-pass medians [105.0, 39.1, 109.7, 90.3, 96.8]
+  rule cost (6 vs 16): {'point': 18.5, 'ci95': [16.268, 23.036]} ; median loss 16->20: {'point': 20.8, 'ci95': [9.789, 62.288]} ; 16->18: {'point': 4.5, 'ci95': [0.922, 42.59]}
+  bootstrap peak-t frequency: {'16': 0.957, '12': 0.041, '14': 0.002}
+  samples below half the t=16 median: {16: [0, 15], 18: [3, 15], 20: [3, 15]}
+==============================================================================
+2. All five sizes under the randomized protocol (laptop)
+llama1.2b  peak t= 8 med 43.28  CVpk 10.6 [[2.047, 13.886]]  CV20 19.2 [[7.68, 26.501]]  ratio 1.81 [[1.085, 4.43]]  LOPO [1.84, 1.25, 1.8, 1.82, 3.77]
+qwen1.5b   peak t= 8 med 45.83  CVpk 7.1 [[0.633, 7.521]]  CV20 29.0 [[13.787, 31.567]]  ratio 4.06 [[2.048, 36.441]]  LOPO [4.4, 4.57, 3.77, 3.79, 4.06]
+qwen3b     peak t= 9 med 24.75  CVpk 5.7 [[2.377, 7.094]]  CV20 9.0 [[4.557, 10.669]]  ratio 1.59 [[1.436, 2.389]]  LOPO [2.16, 1.57, 1.54, 1.49, 1.6]
+qwen7b     peak t=14 med 11.16  CVpk 4.9 [[1.194, 6.757]]  CV20 11.8 [[6.76, 14.404]]  ratio 2.40 [[1.29, 10.354]]  LOPO [2.29, 3.47, 1.83, 2.33, 2.45]
+qwen7b_ALL peak t=14 med 11.03  CVpk 11.8 [[2.897, 19.053]]  CV20 11.8 [[6.76, 14.404]]  ratio 1.00 [[0.532, 3.108]]  LOPO [0.87, 0.93, 1.83, 0.98, 0.96]
+  7B exclusion sensitivity (t: median all/excl, CV all/excl):
+   t= 1  2.95 / 3.21   CV 39.6 / 11.4   n 15 / 9
+   t= 2  6.09 / 6.09   CV 2.1 / 2.1   n 15 / 15
+   t= 3  7.62 / 7.71   CV 26.6 / 6.4   n 15 / 12
+   t= 4  8.59 / 8.54   CV 7.1 / 7.8   n 15 / 12
+   t= 5  10.00 / 10.00   CV 2.6 / 2.6   n 15 / 15
+   t= 6  10.09 / 10.09   CV 7.4 / 7.4   n 15 / 15
+   t= 7  10.85 / 10.85   CV 5.6 / 5.6   n 15 / 15
+   t= 8  10.50 / 10.50   CV 6.5 / 6.5   n 15 / 15
+   t= 9  10.65 / 10.65   CV 5.6 / 5.6   n 15 / 15
+   t=10  10.57 / 10.57   CV 26.8 / 3.6   n 15 / 12
+   t=12  10.26 / 10.42   CV 9.4 / 8.2   n 15 / 12
+   t=14  11.03 / 11.16   CV 11.8 / 4.9   n 15 / 12
+   t=16  10.63 / 10.63   CV 5.4 / 5.4   n 15 / 15
+   t=18  10.19 / 10.19   CV 11.2 / 11.2   n 15 / 15
+   t=20  9.24 / 9.24   CV 11.8 / 11.8   n 15 / 15
+  ratio of CV ratios 0.5B/7.6B: {'point': 4.71, 'ci95': [0.683, 10.301]}
+==============================================================================
+3. Two-term model: tie rule, cost of the predicted count, out-of-sample Llama
+  fit: 13/16, b1=5.00 BWmax=10.00 ; best-score plateau: 91 grid points, BWmax [10.0, 10.2], b1 [5.0, 14.0]
+  in-sample: ties in 15 of 16 ; loss from using predicted count: mean 0.59% max 5.68% (always-4: mean 9.86%)
+  Llama out-of-sample (params frozen): 4/5 exact, mean loss 0.70% ; modal(t=2) baseline 4/5
+     {'tag': 'Q4_0', 'params': 1.24, 'measured_peak': 2, 'predicted': 2, 'tie': True, 'throughput_loss_pct': 0.0, 'loss_at_4_threads_pct': 17.82}
+     {'tag': 'Q8_0', 'params': 1.24, 'measured_peak': 1, 'predicted': 2, 'tie': True, 'throughput_loss_pct': 3.52, 'loss_at_4_threads_pct': 21.84}
+     {'tag': 'Q4_K_M', 'params': 1.24, 'measured_peak': 2, 'predicted': 2, 'tie': True, 'throughput_loss_pct': 0.0, 'loss_at_4_threads_pct': 13.06}
+     {'tag': 'Q6_K', 'params': 1.24, 'measured_peak': 2, 'predicted': 2, 'tie': True, 'throughput_loss_pct': 0.0, 'loss_at_4_threads_pct': 19.22}
+     {'tag': 'Q5_K_M', 'params': 1.24, 'measured_peak': 2, 'predicted': 2, 'tie': True, 'throughput_loss_pct': 0.0, 'loss_at_4_threads_pct': 9.11}
+  Llama hits across all equally good fits: {4: 91}
+   train miss: {'tag': 'Q8_0', 'params': 0.5, 'measured_peak': 1, 'predicted': 2, 'tie': True, 'throughput_loss_pct': 1.62, 'loss_at_4_threads_pct': 15.26}
+   train miss: {'tag': 'Q3_K_M', 'params': 1.5, 'measured_peak': 4, 'predicted': 3, 'tie': True, 'throughput_loss_pct': 5.68, 'loss_at_4_threads_pct': 0.0}
+   train miss: {'tag': 'F16', 'params': 0.5, 'measured_peak': 1, 'predicted': 2, 'tie': True, 'throughput_loss_pct': 2.15, 'loss_at_4_threads_pct': 15.4}
+
+wrote results.json

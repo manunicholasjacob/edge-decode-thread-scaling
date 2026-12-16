@@ -1,0 +1,5 @@
+q05_q40 qwen2.5-0.5b-instruct-q4_0.gguf bytes=428730208 sha256=7671c0c304e6ce5a7fc577bcb12aba01e2c155cc2efd29b2213c95b18edaf6ed
+q15_q40 qwen2.5-1.5b-instruct-q4_0.gguf bytes=1066227232 sha256=dcd819ff094852c38faba6873d8ff0c9d51eadb2844539e52042ae5d647bbfdb
+q05_q4km qwen2.5-0.5b-instruct-q4_k_m.gguf bytes=491400032 sha256=74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db
+q3_q2k qwen2.5-3b-instruct-q2_k.gguf bytes=1376856480 sha256=8ab4be7ea643fe2b207cf286ce032ca4f5b592f4cebb0db6aa6533c0b26f218d
+q05_q80 qwen2.5-0.5b-instruct-q8_0.gguf bytes=675710816 sha256=ca59ca7f13d0e15a8cfa77bd17e65d24f6844b554a7b6c12e07a5f89ff76844e

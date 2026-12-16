@@ -1,0 +1,86 @@
+[07:06:25] === E4 laptop pcore + freq: passes=4 reps=10 ===
+[07:06:25] pass 1 order: U6 B16 P6 A16 P12 U16
+load_backend: loaded RPC backend from C:\llmpc\bin\ggml-rpc.dll
+load_backend: loaded CPU backend from C:\llmpc\bin\ggml-cpu-alderlake.dll
+[07:06:55]   U6 pass=1 pos=1 bg=21.7%
+started 4 spinners: 7832,10332,33184,3180
+load_backend: loaded RPC backend from C:\llmpc\bin\ggml-rpc.dll
+load_backend: loaded CPU backend from C:\llmpc\bin\ggml-cpu-alderlake.dll
+python remaining: 8
+[07:08:00]   B16 pass=1 pos=2 bg=8.4%
+load_backend: loaded RPC backend from C:\llmpc\bin\ggml-rpc.dll
+load_backend: loaded CPU backend from C:\llmpc\bin\ggml-cpu-alderlake.dll
+[07:08:47]   P6 pass=1 pos=3 bg=6.2%
+load_backend: loaded RPC backend from C:\llmpc\bin\ggml-rpc.dll
+load_backend: loaded CPU backend from C:\llmpc\bin\ggml-cpu-alderlake.dll
+[07:09:34]   A16 pass=1 pos=4 bg=6.9%
+load_backend: loaded RPC backend from C:\llmpc\bin\ggml-rpc.dll
+load_backend: loaded CPU backend from C:\llmpc\bin\ggml-cpu-alderlake.dll
+[07:10:19]   P12 pass=1 pos=5 bg=6.5%
+load_backend: loaded RPC backend from C:\llmpc\bin\ggml-rpc.dll
+load_backend: loaded CPU backend from C:\llmpc\bin\ggml-cpu-alderlake.dll
+[07:11:06]   U16 pass=1 pos=6 bg=4.8%
+[07:11:27] pass 2 order: A16 P6 P12 B16 U6 U16
+load_backend: loaded RPC backend from C:\llmpc\bin\ggml-rpc.dll
+load_backend: loaded CPU backend from C:\llmpc\bin\ggml-cpu-alderlake.dll
+[07:11:53]   A16 pass=2 pos=1 bg=5.3%
+load_backend: loaded RPC backend from C:\llmpc\bin\ggml-rpc.dll
+load_backend: loaded CPU backend from C:\llmpc\bin\ggml-cpu-alderlake.dll
+[07:12:39]   P6 pass=2 pos=2 bg=5.7%
+load_backend: loaded RPC backend from C:\llmpc\bin\ggml-rpc.dll
+load_backend: loaded CPU backend from C:\llmpc\bin\ggml-cpu-alderlake.dll
+[07:13:24]   P12 pass=2 pos=3 bg=6.7%
+started 4 spinners: 36008,10660,3408,23680
+load_backend: loaded RPC backend from C:\llmpc\bin\ggml-rpc.dll
+load_backend: loaded CPU backend from C:\llmpc\bin\ggml-cpu-alderlake.dll
+python remaining: 9
+[07:14:30]   B16 pass=2 pos=4 bg=6.9%
+load_backend: loaded RPC backend from C:\llmpc\bin\ggml-rpc.dll
+load_backend: loaded CPU backend from C:\llmpc\bin\ggml-cpu-alderlake.dll
+[07:15:18]   U6 pass=2 pos=5 bg=9.2%
+load_backend: loaded RPC backend from C:\llmpc\bin\ggml-rpc.dll
+load_backend: loaded CPU backend from C:\llmpc\bin\ggml-cpu-alderlake.dll
+[07:16:05]   U16 pass=2 pos=6 bg=6.6%
+[07:16:25] pass 3 order: U6 P6 P12 U16 A16 B16
+load_backend: loaded RPC backend from C:\llmpc\bin\ggml-rpc.dll
+load_backend: loaded CPU backend from C:\llmpc\bin\ggml-cpu-alderlake.dll
+[07:16:53]   U6 pass=3 pos=1 bg=4.7%
+load_backend: loaded RPC backend from C:\llmpc\bin\ggml-rpc.dll
+load_backend: loaded CPU backend from C:\llmpc\bin\ggml-cpu-alderlake.dll
+[07:17:40]   P6 pass=3 pos=2 bg=18%
+load_backend: loaded RPC backend from C:\llmpc\bin\ggml-rpc.dll
+load_backend: loaded CPU backend from C:\llmpc\bin\ggml-cpu-alderlake.dll
+[07:18:25]   P12 pass=3 pos=3 bg=5.9%
+load_backend: loaded RPC backend from C:\llmpc\bin\ggml-rpc.dll
+load_backend: loaded CPU backend from C:\llmpc\bin\ggml-cpu-alderlake.dll
+[07:19:12]   U16 pass=3 pos=4 bg=7.2%
+load_backend: loaded RPC backend from C:\llmpc\bin\ggml-rpc.dll
+load_backend: loaded CPU backend from C:\llmpc\bin\ggml-cpu-alderlake.dll
+[07:20:00]   A16 pass=3 pos=5 bg=4.4%
+started 4 spinners: 3308,41572,25508,4928
+load_backend: loaded RPC backend from C:\llmpc\bin\ggml-rpc.dll
+load_backend: loaded CPU backend from C:\llmpc\bin\ggml-cpu-alderlake.dll
+python remaining: 8
+[07:21:09]   B16 pass=3 pos=6 bg=10.2%
+[07:21:30] pass 4 order: P12 A16 P6 U6 U16 B16
+load_backend: loaded RPC backend from C:\llmpc\bin\ggml-rpc.dll
+load_backend: loaded CPU backend from C:\llmpc\bin\ggml-cpu-alderlake.dll
+[07:21:55]   P12 pass=4 pos=1 bg=6.1%
+load_backend: loaded RPC backend from C:\llmpc\bin\ggml-rpc.dll
+load_backend: loaded CPU backend from C:\llmpc\bin\ggml-cpu-alderlake.dll
+[07:22:42]   A16 pass=4 pos=2 bg=4.7%
+load_backend: loaded RPC backend from C:\llmpc\bin\ggml-rpc.dll
+load_backend: loaded CPU backend from C:\llmpc\bin\ggml-cpu-alderlake.dll
+[07:23:28]   P6 pass=4 pos=3 bg=8.8%
+load_backend: loaded RPC backend from C:\llmpc\bin\ggml-rpc.dll
+load_backend: loaded CPU backend from C:\llmpc\bin\ggml-cpu-alderlake.dll
+[07:24:16]   U6 pass=4 pos=4 bg=7%
+load_backend: loaded RPC backend from C:\llmpc\bin\ggml-rpc.dll
+load_backend: loaded CPU backend from C:\llmpc\bin\ggml-cpu-alderlake.dll
+[07:25:03]   U16 pass=4 pos=5 bg=5.3%
+started 4 spinners: 31992,33984,2072,18700
+load_backend: loaded RPC backend from C:\llmpc\bin\ggml-rpc.dll
+load_backend: loaded CPU backend from C:\llmpc\bin\ggml-cpu-alderlake.dll
+python remaining: 8
+[07:26:06]   B16 pass=4 pos=6 bg=7.1%
+[07:26:27] === E4 DONE ===

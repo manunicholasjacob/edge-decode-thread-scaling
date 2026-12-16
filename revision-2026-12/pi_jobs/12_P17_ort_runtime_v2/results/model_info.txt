@@ -1,0 +1,1 @@
+model_int8.onnx bytes=512096557 sha256=41834041ab1b29eff9fc592f1a29a1844133aea35832ea9fa91682be13016100 url=https://huggingface.co/onnx-community/Qwen2.5-0.5B-Instruct/resolve/main/onnx/model_int8.onnx

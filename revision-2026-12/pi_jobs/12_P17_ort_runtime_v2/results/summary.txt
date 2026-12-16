@@ -1,0 +1,7 @@
+A_t3 decode tok/s median=3.95 cv=1.2% n=9
+B_t3_loaded decode tok/s median=3.99 cv=1.5% n=9
+D_t4_loaded decode tok/s median=3.64 cv=1.8% n=9
+T1 decode tok/s median=3.61 cv=0.6% n=9
+T2 decode tok/s median=3.93 cv=1.2% n=9
+T3 decode tok/s median=3.96 cv=0.8% n=9
+T4 decode tok/s median=4.01 cv=2.3% n=9

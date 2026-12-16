@@ -1,0 +1,40 @@
+llama1.2b  peak t=8
+   t= 8 between-cell share 0.968, slow cells 0/5, cell medians [43.28, 39.57, 44.2, 43.05, 53.26]
+   t= 9 between-cell share 0.964, slow cells 0/5, cell medians [40.36, 38.2, 40.72, 38.98, 48.22]
+   t=10 between-cell share 0.945, slow cells 0/5, cell medians [39.32, 39.13, 38.67, 41.15, 50.71]
+   t=12 between-cell share 0.386, slow cells 0/5, cell medians [38.73, 39.47, 40.82, 42.27, 41.19]
+   t=14 between-cell share 0.746, slow cells 0/5, cell medians [42.99, 39.78, 45.02, 37.99, 50.27]
+   t=16 between-cell share 0.918, slow cells 0/5, cell medians [39.09, 42.77, 40.3, 41.5, 54.87]
+   t=18 between-cell share 0.735, slow cells 1/5, cell medians [35.11, 41.86, 28.54, 39.52, 45.91]
+   t=20 between-cell share 0.692, slow cells 1/5, cell medians [40.05, 25.89, 34.83, 37.06, 44.79]
+   slow cells above the peak: 2 of 35
+qwen0.5b   peak t=16
+   t=16 between-cell share 0.312, slow cells 0/5, cell medians [125.77, 125.21, 119.72, 122.24, 122.2]
+   t=18 between-cell share 0.821, slow cells 2/5, cell medians [50.72, 71.88, 119.21, 119.06, 122.09]
+   t=20 between-cell share 0.871, slow cells 3/5, cell medians [105.04, 39.07, 109.65, 90.34, 96.83]
+   slow cells above the peak: 5 of 10
+qwen1.5b   peak t=8
+   t= 8 between-cell share 0.982, slow cells 0/5, cell medians [39.83, 39.82, 46.27, 46.35, 46.09]
+   t= 9 between-cell share 0.924, slow cells 1/5, cell medians [42.69, 33.15, 47.2, 47.15, 40.14]
+   t=10 between-cell share 0.821, slow cells 1/5, cell medians [42.17, 31.05, 47.21, 42.72, 39.6]
+   t=12 between-cell share 0.229, slow cells 0/5, cell medians [45.11, 41.52, 45.64, 50.31, 42.61]
+   t=14 between-cell share 0.104, slow cells 0/5, cell medians [46.38, 44.85, 50.36, 45.26, 39.18]
+   t=16 between-cell share 0.646, slow cells 1/5, cell medians [33.63, 38.16, 41.46, 52.84, 50.21]
+   t=18 between-cell share 0.533, slow cells 1/5, cell medians [38.34, 42.2, 31.31, 52.31, 50.62]
+   t=20 between-cell share 0.689, slow cells 3/5, cell medians [26.0, 27.31, 48.87, 50.24, 29.39]
+   slow cells above the peak: 7 of 35
+qwen3b     peak t=9
+   t= 9 between-cell share 0.661, slow cells 0/5, cell medians [21.35, 24.75, 25.02, 24.94, 24.96]
+   t=10 between-cell share 0.682, slow cells 0/5, cell medians [21.3, 24.53, 24.27, 24.37, 25.48]
+   t=12 between-cell share 0.304, slow cells 0/5, cell medians [22.12, 24.6, 23.88, 24.02, 23.13]
+   t=14 between-cell share 0.695, slow cells 0/5, cell medians [20.25, 24.25, 26.16, 24.48, 24.63]
+   t=16 between-cell share 0.386, slow cells 0/5, cell medians [22.81, 24.38, 24.82, 25.17, 24.67]
+   t=18 between-cell share 0.347, slow cells 0/5, cell medians [22.26, 24.06, 24.66, 24.49, 25.23]
+   t=20 between-cell share 0.49, slow cells 1/5, cell medians [18.96, 22.54, 23.44, 22.8, 22.88]
+   slow cells above the peak: 1 of 30
+qwen7b     peak t=14
+   t=14 between-cell share 0.488, slow cells 0/4, cell medians [11.51, 11.03, 11.3, 10.59]
+   t=16 between-cell share 0.876, slow cells 0/5, cell medians [10.4, 10.63, 11.55, 11.03, 10.01]
+   t=18 between-cell share 0.79, slow cells 1/5, cell medians [10.67, 10.73, 9.23, 7.92, 9.94]
+   t=20 between-cell share 0.794, slow cells 2/5, cell medians [10.79, 10.29, 7.74, 8.71, 9.14]
+   slow cells above the peak: 3 of 15
