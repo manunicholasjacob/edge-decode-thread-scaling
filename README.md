@@ -7,6 +7,9 @@ Randomized Measurement Study on a Hybrid Laptop and a Homogeneous Board"**. Its 
 version was titled "Use More Threads, Not Fewer: Thread Scaling for LLM Decode on
 Hybrid and Homogeneous Edge CPUs".
 
+Archived version for the revised manuscript: v1.1.1, DOI
+[10.5281/zenodo.25277941](https://doi.org/10.5281/zenodo.25277941).
+
 **Status, 16 December 2026:** IEEE Transactions on Parallel and Distributed Systems
 rejected the first version on 2 December 2026. A revised manuscript was submitted to a
 journal on 15 December 2026. The records and scripts it adds are in
