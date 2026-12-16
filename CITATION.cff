@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this data or code, please cite it as below."
-title: "Use More Threads, Not Fewer: Thread Scaling for LLM Decode on Hybrid and Homogeneous Edge CPUs (measurement artifact)"
+title: "How Many Threads for LLM Decode on an Edge CPU? A Randomized Measurement Study on a Hybrid Laptop and a Homogeneous Board (measurement artifact)"
 authors:
   - family-names: "Jacob"
     given-names: "Manu Nicholas"
@@ -10,7 +10,7 @@ type: software
 license: MIT
 repository-code: "https://github.com/manunicholasjacob/edge-decode-thread-scaling"
 url: "https://manunicholasjacob.com/"
-version: "1.1.0"
+version: "1.1.1"
 date-released: "2026-12-16"
 keywords:
   - "LLM inference"

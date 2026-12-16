@@ -2,8 +2,10 @@
 
 [![reproduce](https://github.com/manunicholasjacob/edge-decode-thread-scaling/actions/workflows/reproduce.yml/badge.svg)](https://github.com/manunicholasjacob/edge-decode-thread-scaling/actions/workflows/reproduce.yml)
 
-Measurement artifact for **"Use More Threads, Not Fewer: Thread Scaling for LLM
-Decode on Hybrid and Homogeneous Edge CPUs"**.
+Measurement artifact for **"How Many Threads for LLM Decode on an Edge CPU? A
+Randomized Measurement Study on a Hybrid Laptop and a Homogeneous Board"**. Its first
+version was titled "Use More Threads, Not Fewer: Thread Scaling for LLM Decode on
+Hybrid and Homogeneous Edge CPUs".
 
 **Status, 16 December 2026:** IEEE Transactions on Parallel and Distributed Systems
 rejected the first version on 2 December 2026. A revised manuscript was submitted to a
