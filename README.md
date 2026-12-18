@@ -24,6 +24,8 @@ one does not.
 
 ## What the paper found
 
+**Note, 18 December 2026:** this section describes the first (TPDS) version. The revised manuscript, under review since 15 December 2026, withdraws the "reliability, not speed" description: the measured median loss at 20 threads does not support it. The revised results and their records are in [`revision-2026-12/`](revision-2026-12/README.md).
+
 Practitioner guidance for LLM decode on hybrid CPUs is to cap the thread count
 at the performance-core count. On an Intel i7-12700H that advice costs 18.5% of
 decode throughput: throughput keeps rising past the P-core boundary to a peak at
